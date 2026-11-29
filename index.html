@@ -11,48 +11,83 @@
 <link rel="apple-touch-icon" href="assets/logo/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@500;600&display=swap" rel="stylesheet">
 <!-- Look and flow inspired by a premium brand site: announcement bar, full-bleed hero, trust strip, story, FAQ -->
-<link rel="preload" as="image" href="assets/loader/field-sunrise.jpg" imagesrcset="assets/loader/field-sunrise-sm.jpg 1024w, assets/loader/field-sunrise.jpg 1536w" imagesizes="max(100vw,177.78vh)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/loader/bullock-cart.webp" fetchpriority="high">
+<script>
+/* LOADING SCREEN VERSION
+   "white" = the bullock cart working in place in the centre of a plain white screen (current)
+   "field" = the cart driving left to right across the painted sunrise paddy field (previous version, kept)
+   To switch back, change LOADER below. Either one can be previewed with ?loader=white or ?loader=field */
+(function(){var LOADER="white",q=/[?&]loader=(white|field)\b/.exec(location.search),v=q?q[1]:LOADER;window.__ldrV=v;
+ function pre(h,x){var l=document.createElement("link");l.rel="preload";l.as="image";l.href=h;l.setAttribute("fetchpriority","high");for(var k in x)l.setAttribute(k,x[k]);document.head.appendChild(l)}
+ if(v==="white"){pre("assets/loader/bullock-cart-white.webp");pre("assets/loader/bullock-farmer.webp")}
+ else pre("assets/loader/bullock-cart.webp");
+ if(v==="field")pre("assets/loader/field-sunrise.jpg",{imagesrcset:"assets/loader/field-sunrise-sm.jpg 1024w, assets/loader/field-sunrise.jpg 1536w",imagesizes:"max(100vw,177.78vh)"})})();
+</script>
 <link rel="preload" as="image" href="assets/hero-poster.jpg" media="(min-width: 761px)">
 <link rel="preload" as="image" href="assets/hero-poster-m.jpg" media="(max-width: 760px)">
 <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body>
-<div class="ldr" id="ldr" role="status" aria-label="Loading SSR Rice Mill">
- <!-- painted sunrise paddy field + a farmer driving his bullock cart of harvested paddy along the bund (artwork in assets/loader) -->
- <div class="ldr-stage" aria-hidden="true"><div class="ldr-cam">
-  <img class="ldr-bg" src="assets/loader/field-sunrise.jpg" srcset="assets/loader/field-sunrise-sm.jpg 1024w, assets/loader/field-sunrise.jpg 1536w" sizes="max(100vw,177.78vh)" alt="" decoding="async" fetchpriority="high">
-  <div class="ldr-glow"></div><div class="ldr-mist"></div>
-  <div class="ldr-shadow"></div><div class="ldr-cart"></div>
- </div></div>
-</div>
+<div class="ldr" id="ldr" role="status" aria-label="Loading SSR Rice Mill"></div>
 <script>
-/* loading screen: painted sunrise field; a farmer drives his pair of white bulls and a cart of harvested paddy along the bund
-   towards the sun. The motion is one real gait cycle (20 frames); the frame shown is driven by the distance travelled,
-   so hooves and wheels never slide. Stays at least ~3.2s, hides once the page has loaded and drawn (at most ~5s once the site is drawn, even on slow networks). */
-(function(){var l=document.getElementById("ldr");if(!l)return;var d=document.documentElement;
- d.classList.add("ldg");
- var stage=l.querySelector(".ldr-stage"),cart=l.querySelector(".ldr-cart"),sh=l.querySelector(".ldr-shadow"),bg=l.querySelector(".ldr-bg"),
+/* Loading screen. A farmer and his pair of white bulls with a cart of harvested paddy. The motion is one real gait cycle
+   (20 frames, assets/loader/bullock-cart.webp); the frame shown is driven by the ground covered, so hooves and wheels never slide.
+   Version (chosen in <head>):
+   - "white": on a plain white screen, the cart stays in the centre and works in place - bulls stepping, wheels turning,
+     the farmer lifting and lowering his stick - while a faint path with pebbles slides under it at walking speed.
+     Two layers: bullock-cart-white.webp (bulls + cart, one gait loop) and bullock-farmer.webp (the farmer, his own loop).
+   - "field" (previous): the cart drives left to right along the bund of a painted sunrise paddy field.
+   Stays at least ~3.2s, hides once the page has loaded and drawn (at most ~5s once the site is drawn, even on slow networks). */
+(function(){var l=document.getElementById("ldr");if(!l)return;var d=document.documentElement,V=window.__ldrV==="field"?"field":"white";
+ d.classList.add("ldg");l.classList.add("v-"+V);
+ l.innerHTML=V==="field"
+  ? '<div class="ldr-stage" aria-hidden="true"><div class="ldr-cam">'+
+    '<img class="ldr-bg" src="assets/loader/field-sunrise.jpg" srcset="assets/loader/field-sunrise-sm.jpg 1024w, assets/loader/field-sunrise.jpg 1536w" sizes="max(100vw,177.78vh)" alt="" decoding="async" fetchpriority="high">'+
+    '<div class="ldr-glow"></div><div class="ldr-mist"></div><div class="ldr-shadow"></div><div class="ldr-cart"></div></div></div>'
+  : '<div class="ldr-ground" aria-hidden="true"></div><div class="ldr-shadow" aria-hidden="true"></div><div class="ldr-cart" aria-hidden="true"><div class="ldr-farmer"></div></div>';
+ var cart=l.querySelector(".ldr-cart"),sh=l.querySelector(".ldr-shadow"),
   still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches,t0=Date.now(),gone=false,MIN=3200,
-  /* sprite: 20 frames of 590x300 in a 5x4 grid; hooves/wheels touch the ground at 99.3% of the frame height;
-     one gait cycle covers 0.4923 x frame height of ground */
-  N=20,COLS=5,ROWS=4,ASPECT=590/300,FOOT=0.9933,DIST=0.4923,
-  tall=window.innerWidth<window.innerHeight,CYCLE=1.25,START=tall?.30:.26,END=tall?.95:.88,pos=START,phase=0,last=0;
- function shown(){l.classList.add("in")}
- if(bg.complete&&bg.naturalWidth)shown();else{bg.addEventListener("load",shown);bg.addEventListener("error",shown)}
- var img=new Image();img.onload=function(){cart.classList.add("ok");sh.classList.add("ok")};img.src="assets/loader/bullock-cart.webp";
- /* the bund (mud path) in the picture: its surface runs from 70% of the height at the left edge to 76.8% at the right */
- function groundY(fx){return .70+.068*fx}
- function place(dt){var sw=stage.offsetWidth,shh=stage.offsetHeight,vw=window.innerWidth,hh=shh*(tall?.13:.33),ww=hh*ASPECT;
-  if(tall&&ww>vw*.62){ww=vw*.62;hh=ww/ASPECT}
-  if(!still){var step=(DIST*hh/CYCLE)*dt;pos+=step/vw;phase=(phase+step/(DIST*hh))%1}
-  if(pos>END){pos=START;cart.classList.remove("ok");sh.classList.remove("ok");setTimeout(function(){cart.classList.add("ok");sh.classList.add("ok")},60)}
-  var vx=still?.5:pos,sx=(vx*vw+(sw-vw)/2),fx=sx/sw,gy=groundY(fx)*shh,k=Math.floor(phase*N)%N,
-   tilt=Math.atan(.068*shh/sw);   /* lean with the path so the bulls' hooves and the wheel both touch it */
+  /* sprite: N frames in a COLS x ROWS grid; hooves/wheels touch the ground at FOOT x the frame height;
+     one gait cycle (CYCLE seconds) covers DIST x frame height of ground */
+  W=V==="white",
+  N=W?19:20,COLS=5,ROWS=4,ASPECT=W?593/320:590/300,FOOT=W?.995:.9933,DIST=W?.2545:.4923,CYCLE=W?.7917:1.25,phase=0,last=0,place,
+  fm=l.querySelector(".ldr-farmer"),FN=24,FC=6,FR=4,FCYC=1,fphase=0;   /* farmer layer (white only): 24 frames, 6x4, 1s loop */
+ function lit(){[cart,sh,l.querySelector(".ldr-ground")].forEach(function(e){if(e)e.classList.add("ok")})}
+ var img=new Image();
+ if(W){var img2=new Image(),n=0;img.onload=img2.onload=function(){if(++n===2)lit()};img2.src="assets/loader/bullock-farmer.webp";img.src="assets/loader/bullock-cart-white.webp"}
+ else{img.onload=lit;img.src="assets/loader/bullock-cart.webp"}
+ function frame(ww,hh){var k=Math.floor(phase*N)%N;
   cart.style.height=hh+"px";cart.style.width=ww+"px";cart.style.backgroundSize=(COLS*ww)+"px "+(ROWS*hh)+"px";
-  cart.style.backgroundPosition=(-(k%COLS)*ww)+"px "+(-Math.floor(k/COLS)*hh)+"px";
-  cart.style.transform="translate("+(sx-ww/2)+"px,"+(gy-FOOT*hh)+"px) rotate("+tilt+"rad) scaleX(-1)";   /* the footage faces left; mirrored so he drives left to right */
-  sh.style.width=ww*.96+"px";sh.style.transform="translate("+(sx-ww*.48)+"px,"+(gy-hh*.03)+"px) rotate("+tilt+"rad)"}
+  cart.style.backgroundPosition=(-(k%COLS)*ww)+"px "+(-Math.floor(k/COLS)*hh)+"px"}
+ if(V==="white"){
+  /* in place, centred. The path slides left at exactly the bulls' walking speed (the footage faces left; mirrored so they head right) */
+  var gr=l.querySelector(".ldr-ground"),gx=0;
+  place=function(dt){var vw=window.innerWidth,vh=window.innerHeight,ww=Math.min(vw*.86,vh*.4*ASPECT,780),hh=ww/ASPECT,
+    x=(vw-ww)/2,gy=vh*.5+hh*.48,step=still?0:(DIST*hh/CYCLE)*dt;
+   phase=(phase+step/(DIST*hh))%1;gx-=step;frame(ww,hh);
+   if(!still)fphase=(fphase+dt/FCYC)%1;
+   var kf=Math.floor(fphase*FN)%FN,fw=fm.offsetWidth,fh=fm.offsetHeight;
+   fm.style.backgroundSize=(FC*fw)+"px "+(FR*fh)+"px";fm.style.backgroundPosition=(-(kf%FC)*fw)+"px "+(-Math.floor(kf/FC)*fh)+"px";
+   cart.style.transform="translate("+x+"px,"+(gy-FOOT*hh)+"px) scaleX(-1)";
+   sh.style.width=ww*.9+"px";sh.style.height=hh*.07+"px";sh.style.transform="translate("+(x+ww*.05)+"px,"+(gy-hh*.035)+"px)";
+   gr.style.width=Math.min(vw,ww*1.5)+"px";gr.style.transform="translate("+(vw-Math.min(vw,ww*1.5))/2+"px,"+gy+"px)";
+   gr.style.backgroundPositionX=gx+"px,"+gx+"px,"+gx+"px,0"};
+ }else{
+  var stage=l.querySelector(".ldr-stage"),bg=l.querySelector(".ldr-bg"),
+   tall=window.innerWidth<window.innerHeight,START=tall?.30:.26,END=tall?.95:.88,pos=START;
+  function shown(){l.classList.add("in")}
+  if(bg.complete&&bg.naturalWidth)shown();else{bg.addEventListener("load",shown);bg.addEventListener("error",shown)}
+  /* the bund (mud path) in the picture: its surface runs from 70% of the height at the left edge to 76.8% at the right */
+  function groundY(fx){return .70+.068*fx}
+  place=function(dt){var sw=stage.offsetWidth,shh=stage.offsetHeight,vw=window.innerWidth,hh=shh*(tall?.13:.33),ww=hh*ASPECT;
+   if(tall&&ww>vw*.62){ww=vw*.62;hh=ww/ASPECT}
+   if(!still){var step=(DIST*hh/CYCLE)*dt;pos+=step/vw;phase=(phase+step/(DIST*hh))%1}
+   if(pos>END){pos=START;cart.classList.remove("ok");sh.classList.remove("ok");setTimeout(function(){cart.classList.add("ok");sh.classList.add("ok")},60)}
+   var vx=still?.5:pos,sx=(vx*vw+(sw-vw)/2),fx=sx/sw,gy=groundY(fx)*shh,
+    tilt=Math.atan(.068*shh/sw);   /* lean with the path so the bulls' hooves and the wheel both touch it */
+   frame(ww,hh);
+   cart.style.transform="translate("+(sx-ww/2)+"px,"+(gy-FOOT*hh)+"px) rotate("+tilt+"rad) scaleX(-1)";   /* the footage faces left; mirrored so he drives left to right */
+   sh.style.width=ww*.96+"px";sh.style.transform="translate("+(sx-ww*.48)+"px,"+(gy-hh*.03)+"px) rotate("+tilt+"rad)"};
+ }
  function loop(t){if(gone)return;var dt=last?Math.min((t-last)/1000,.05):0;last=t;place(dt);requestAnimationFrame(loop)}
  requestAnimationFrame(loop);
  function hide(){if(gone)return;gone=true;l.classList.add("done");d.classList.remove("ldg");setTimeout(function(){if(l.parentNode)l.parentNode.removeChild(l)},900)}
