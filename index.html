@@ -13,7 +13,8 @@
 <!-- Look and flow inspired by a premium brand site: announcement bar, full-bleed hero, trust strip, story, FAQ -->
 <link rel="preload" as="image" href="assets/loader/field-sunrise.jpg" imagesrcset="assets/loader/field-sunrise-sm.jpg 1024w, assets/loader/field-sunrise.jpg 1536w" imagesizes="max(100vw,177.78vh)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/loader/bullock-cart.webp" fetchpriority="high">
-<link rel="preload" as="image" href="assets/hero-poster.jpg">
+<link rel="preload" as="image" href="assets/hero-poster.jpg" media="(min-width: 761px)">
+<link rel="preload" as="image" href="assets/hero-poster-m.jpg" media="(max-width: 760px)">
 <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body>
@@ -28,7 +29,7 @@
 <script>
 /* loading screen: painted sunrise field; a farmer drives his pair of white bulls and a cart of harvested paddy along the bund
    towards the sun. The motion is one real gait cycle (20 frames); the frame shown is driven by the distance travelled,
-   so hooves and wheels never slide. Stays at least ~3.2s, hides when the page has loaded, never longer than 7s. */
+   so hooves and wheels never slide. Stays at least ~3.2s, hides once the page has loaded and drawn (at most ~5s once the site is drawn, even on slow networks). */
 (function(){var l=document.getElementById("ldr");if(!l)return;var d=document.documentElement;
  d.classList.add("ldg");
  var stage=l.querySelector(".ldr-stage"),cart=l.querySelector(".ldr-cart"),sh=l.querySelector(".ldr-shadow"),bg=l.querySelector(".ldr-bg"),
@@ -55,9 +56,11 @@
  function loop(t){if(gone)return;var dt=last?Math.min((t-last)/1000,.05):0;last=t;place(dt);requestAnimationFrame(loop)}
  requestAnimationFrame(loop);
  function hide(){if(gone)return;gone=true;l.classList.add("done");d.classList.remove("ldg");setTimeout(function(){if(l.parentNode)l.parentNode.removeChild(l)},900)}
- function ready(){setTimeout(hide,Math.max(0,MIN-(Date.now()-t0)))}
+ /* never lift the curtain on an empty page: wait until the app has drawn the site (slow phone networks) */
+ function app(){var r=document.getElementById("root");return !!(r&&r.firstElementChild)}
+ function ready(){(function w(){if(app())setTimeout(hide,Math.max(0,MIN-(Date.now()-t0)));else setTimeout(w,100)})()}
  if(document.readyState==="complete")ready();else addEventListener("load",ready);
- setTimeout(hide,7000);
+ setTimeout(function cap(){if(app()||Date.now()-t0>20000)hide();else setTimeout(cap,250)},5000);
  addEventListener("pageshow",function(e){if(e.persisted)hide()})})();
 </script>
 <div id="root"></div>

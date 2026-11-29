@@ -8,5 +8,3 @@ export const reducedMotion = () => window.matchMedia && matchMedia('(prefers-red
 const ua = navigator.userAgent;
 export const IS_MOBILE = /Android|iPhone|iPad|iPod|Mobile|Opera Mini|IEMobile/i.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(ua));
 
-/* swallow autoplay rejections */
-export const playSafe = (v) => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
