@@ -134,24 +134,28 @@ footer p,footer a{font-size:14px;opacity:.75;display:block;margin-bottom:8px}foo
 /* story */
 .sintro{padding:11vh 0 7vh;text-align:center}
 .sstory{position:relative}
-.stage{position:sticky;top:0;height:100vh;background:#12261a;color:var(--cream);display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:center;padding:100px var(--pad) 56px;overflow:hidden}
-.sl{max-width:520px;transition:opacity .3s,transform .3s}.sl.out{opacity:0;transform:translateY(22px)}
+.stage{position:relative;background:#12261a;color:var(--cream);display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:center;padding:clamp(56px,8vw,100px) var(--pad);overflow:hidden}
+/* every chapter's text sits in the same grid cell (the tallest sets the height), so the page never jumps when chapters change */
+.sl{display:grid;max-width:520px}
+.st{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .4s ease,transform .4s ease,visibility 0s linear .4s}
+.st.on{opacity:1;visibility:visible;transform:none;transition:opacity .6s ease .2s,transform .6s ease .2s,visibility 0s}
 .snum{font-family:'Cormorant Garamond';font-size:clamp(90px,13vw,190px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(227,176,75,.55);margin-bottom:10px}
 .sk{display:block;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-.sl h2{font-family:'Cormorant Garamond';font-weight:400;font-size:clamp(34px,4.6vw,66px);line-height:1;margin-bottom:18px}
+.sl h3{font-family:'Cormorant Garamond';font-weight:400;font-size:clamp(34px,4.6vw,66px);line-height:1;margin-bottom:18px}
 .sl p{opacity:.8;font-size:18px;margin-bottom:22px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
 .chips span{border:1px solid rgba(248,243,232,.3);border-radius:30px;padding:6px 16px;font-size:13px}
 .sl .glass{border-color:var(--gold);color:var(--gold)}.sl .glass:hover{color:var(--ink)}
-.sr{position:relative;height:min(68vh,620px);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -30px #000a}
+.sr{position:relative;height:clamp(360px,62vh,620px);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -30px #000a;isolation:isolate;touch-action:pan-y}
 .sc2{position:absolute;inset:0;opacity:0;transition:opacity .9s;background:#0d1a12}
 .sc2.on{opacity:1}
 .sc2 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .sc2:not(.on) *{animation-play-state:paused!important}
-.pr{position:absolute;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:9px;z-index:3}
-.pr button{width:9px;height:9px;border-radius:50%;background:rgba(18,38,26,.3);transition:.3s;padding:0}
-.pr button.on{background:var(--green);height:26px;border-radius:6px}
-.sbar{position:absolute;left:var(--pad);right:var(--pad);bottom:26px;height:2px;background:rgba(255,255,255,.14)}
+.pr{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:10px;z-index:3;background:rgba(0,0,0,.4);padding:9px 14px;border-radius:20px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pr button{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55);transition:.3s;padding:0;cursor:pointer}
+.pr button.on{width:22px;border-radius:6px;background:var(--gold)}
+/* countdown to the next chapter */
+.sbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.14);z-index:3}
 .sbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),#fff3c4)}
 .sw{animation:swy 3s ease-in-out infinite alternate}@keyframes swy{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
 .grow{animation:gw 4s ease-out infinite}@keyframes gw{0%{transform:scaleY(.05)}45%,100%{transform:scaleY(1)}}
@@ -179,8 +183,7 @@ footer p,footer a{font-size:14px;opacity:.75;display:block;margin-bottom:8px}foo
 .rej{animation:rj 5s linear infinite}@keyframes rj{0%{transform:translate(0,0);opacity:1}55%{transform:translate(190px,0);opacity:1}72%{transform:translate(205px,-26px)}100%{transform:translate(235px,95px);opacity:0}}
 .pour{animation:pr2 .9s linear infinite}@keyframes pr2{from{transform:translateY(-20px);opacity:0}20%{opacity:1}to{transform:translateY(60px);opacity:.2}}
 .lid{animation:ld .35s ease-in-out infinite alternate;transform-origin:200px 150px}@keyframes ld{from{transform:rotate(-1.5deg) translateY(0)}to{transform:rotate(1.5deg) translateY(-3px)}}
-.stage .out2{opacity:0}
-@media(max-width:860px){.stage{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding-top:92px;gap:18px}.sr{order:-1;height:36vh}.snum{font-size:80px}.sl p{font-size:16px;margin-bottom:14px}.chips{margin-bottom:16px}.sl h2{font-size:32px}}
+@media(max-width:860px){.stage{grid-template-columns:1fr;gap:22px;padding:26px var(--pad) 52px}.sr{order:-1;height:auto;aspect-ratio:4/3}.sl{max-width:none}.snum{font-size:64px}.sl p{font-size:16px;margin-bottom:14px}.chips{margin-bottom:16px}.sl h3{font-size:30px;margin-bottom:12px}}
 /* cart drawer */
 .ov{position:fixed;inset:0;background:#0007;z-index:60;opacity:0;pointer-events:none;transition:opacity .4s}.ov.on{opacity:1;pointer-events:auto}
 .dr{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--cream);z-index:61;transform:translateX(105%);transition:transform .5s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column}
@@ -253,14 +256,7 @@ footer p,footer a{font-size:14px;opacity:.75;display:block;margin-bottom:8px}foo
 .logo picture{display:block}
 .pr button{position:relative}.pr button::after{content:"";position:absolute;inset:-12px -14px}
 @media(max-width:640px){.logo img{height:44px}}
-@media(max-width:860px){
- .pr{right:auto;left:50%;top:auto;bottom:12px;transform:translateX(-50%);flex-direction:row;background:rgba(0,0,0,.4);padding:9px 14px;border-radius:20px;gap:10px}
- .pr button{background:rgba(255,255,255,.55)}.pr button.on{width:22px;height:9px;background:var(--gold)}
-}
-@media(max-width:860px) and (max-height:720px){
- .stage{padding-top:84px;gap:12px}.sr{height:30vh}.snum{font-size:52px;margin-bottom:2px}.sl h2{font-size:27px;margin-bottom:8px}
- .sl p{font-size:15px;margin-bottom:8px;line-height:1.45}.chips{display:none}.sk{margin-bottom:6px}
-}
+@media(max-width:860px){.pr{bottom:12px;gap:9px;padding:8px 12px}.sr .gnv{width:38px;height:38px}.sr .gnv.pv{left:8px}.sr .gnv.nx{right:8px}}
 @media(max-width:400px){.logo img{height:36px}}
 
 /* varieties, packs and gallery (sack-on-light-card format) */
