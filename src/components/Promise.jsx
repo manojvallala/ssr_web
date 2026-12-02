@@ -2,7 +2,7 @@ import { useLang } from '../i18n.jsx';
 
 const ITEMS = [
   ['01', 'Honest grain', 'Clean, whole kernels with nothing added — just paddy, steam and careful milling.'],
-  ['02', 'Modern & hygienic', 'Japanese Satake sortex machines, with machine cleaning and packing, keep every batch consistent.'],
+  ['02', 'Modern & hygienic', 'Machine-assisted cleaning, sorting and packing keep every batch consistent.'],
   ['03', 'Rooted locally', 'We work with farmers and families from Miryalaguda, Kodad and the surrounding villages.'],
 ];
 

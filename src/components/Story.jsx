@@ -6,8 +6,8 @@ import { SMALL, VIDEO_OK, unload, want } from '../media.js';
 import { Icon } from './Icons.jsx';
 import Video from './Video.jsx';
 
-/* The SSR story: ten real-footage chapters that play by themselves, like the gallery.
-   Each chapter shows for STEP ms (its clip loops meanwhile), then the next one fades in; after chapter 10 it starts again.
+/* The SSR story: eleven footage chapters that play by themselves, like the gallery.
+   Each chapter shows for STEP ms (its clip loops meanwhile), then the next one fades in; after the last chapter it starts again.
    Previous/next arrows, the dots, swipe (phones) and the arrow keys move by hand; after that the chapter stays HOLD ms.
    Plays only while the section is on screen (and the hover pauses it on desktop). Nothing depends on scrolling.
    Clip for chapter N = /assets/story/NN.mp4 (phones: NN-m.mp4), poster picture NN.jpg (texts in data/content.js). */

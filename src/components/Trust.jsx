@@ -1,7 +1,7 @@
 import { useLang } from '../i18n.jsx';
 import { Icon } from './Icons.jsx';
 
-const ITEMS = [['award', '28 years', 'of experience in the rice field'], ['leaf', '100% natural', 'No additives, ever'], ['star', 'Satake sortex', 'Japanese colour sorting'], ['package', 'Freshly packed', 'Sealed at the mill']];
+const ITEMS = [['award', '28 years', 'of experience in the rice field'], ['leaf', '100% natural', 'No additives, ever'], ['star', 'Satake technology', 'From Japan'], ['package', 'Freshly packed', 'Sealed at the mill']];
 
 export default function Trust() {
   const { tr } = useLang();

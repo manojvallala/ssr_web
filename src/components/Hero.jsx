@@ -4,7 +4,7 @@ import { SMALL, VIDEO_OK, vsrc, want } from '../media.js';
 import Video from './Video.jsx';
 import { Seal } from './Tagline.jsx';
 
-const STEPS = [['1', 'Buy paddy', 'from local farmers'], ['2', 'Clean', 'dust, stones & chaff removed'], ['3', 'Mill & polish', 'on modern machines'], ['4', 'Sort & pack', 'on Japanese Satake sortex']];
+const STEPS = [['1', 'Buy paddy', 'from local farmers'], ['2', 'Clean', 'dust, stones & chaff removed'], ['3', 'Mill & polish', 'on modern machines'], ['4', 'Sort & pack', 'ready for kitchens & trade']];
 const POINTS = ['Quality rice', 'Wholesale supply', 'Custom milling', '28 years in the rice field'];
 
 export default function Hero() {

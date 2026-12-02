@@ -2,9 +2,9 @@
 // HTML entities (&mdash; &amp; ...) are kept as written and decoded where they are shown.
 
 /* Announcement bar (items are joined with a gold "|"); an <a href="...">text</a> inside an item becomes a link */
-export const ANNOUNCE = ["28 years in the rice field","SSR &amp; A+ Brands","Cleaned &middot; Milled &middot; Satake-sorted","Call <a href=\"tel:+919963083339\">9963083339</a> / <a href=\"tel:+918019832780\">8019832780</a>"];
+export const ANNOUNCE = ["28 years in the rice field","SSR &amp; A+ Brands","Cleaned &middot; Milled &middot; Sorted","Call <a href=\"tel:+919963083339\">9963083339</a> / <a href=\"tel:+918019832780\">8019832780</a>"];
 
-export const ANNOUNCE_TE = ["బియ్యం రంగంలో 28 ఏళ్లు","SSR &amp; A+ బ్రాండ్లు","శుభ్రపరచడం &middot; మిల్లింగ్ &middot; సటాకే సార్టింగ్","కాల్ చేయండి <a href=\"tel:+919963083339\">9963083339</a> / <a href=\"tel:+918019832780\">8019832780</a>"];
+export const ANNOUNCE_TE = ["బియ్యం రంగంలో 28 ఏళ్లు","SSR &amp; A+ బ్రాండ్లు","శుభ్రపరచడం &middot; మిల్లింగ్ &middot; గ్రేడింగ్","కాల్ చేయండి <a href=\"tel:+919963083339\">9963083339</a> / <a href=\"tel:+918019832780\">8019832780</a>"];
 
 /* Frequently asked questions: [question, answer] */
 export const FAQS = [
@@ -34,7 +34,8 @@ export const CH = [
   ["Pre-cleaning","Dust, chaff, straw and stones are taken out so that only clean paddy moves on to the next stage.",["Sieving","Air blowing","Stone removal"]],
   ["Soaking &amp; steaming &mdash; the parboil","Clean paddy is soaked in warm water, then steamed. Steam seals goodness from the husk into the kernel &mdash; this is what makes parboiled rice firm, golden and non-sticky.",["Warm-water soak","Nutrients sealed in","Less breakage"]],
   ["Drying, hulling &amp; milling","Once dried to the right moisture, the paddy passes through modern rollers that remove the husk and bran one careful pass at a time, keeping the grain whole.",["Even drying","Husk separated","Whole grains"]],
-  ["Polishing &amp; sorting","Grain is polished, graded by size and then passed through our Japanese Satake sortex, whose cameras pick out broken, discoloured and stray grains.",["Polished finish","Size grading","Satake colour sorting"]],
+  ["Polishing &amp; grading","Grain is polished to a clean finish and graded by size, so every bag holds grains of an even length.",["Polished finish","Size grading"]],
+  ["Colour sortex","Next the rice runs through our colour sortex. It checks the falling grains one by one and blows out any discoloured, chalky or broken grain with a quick puff of air, so only clean, even rice moves on to packing.",["Grain-by-grain check","Discoloured grains out","Clean, even rice"]],
   ["Weighed, sealed, packed","Rice is weighed into 26 kg and 30 kg bags for families, shops and caterers, then sealed and stacked, ready to leave the mill.",["26 kg &amp; 30 kg bags","Hygienically sealed"]],
   ["Home","From our mill to your kitchen &mdash; fluffy, fragrant, honest rice. That is the SSR story, grain by grain.",["Fresh from the mill","Delivered with care"]]
  ];
@@ -47,7 +48,8 @@ export const CH_TE = [
   ["ముందస్తు శుభ్రత","దుమ్ము, తాలు, గడ్డి, రాళ్లు తొలగిస్తాం &mdash; శుభ్రమైన వడ్లు మాత్రమే తర్వాతి దశకు వెళ్తాయి.",["జల్లెడ పట్టడం","గాలి ఊదడం","రాళ్ల తొలగింపు"]],
   ["నానబెట్టడం &amp; ఆవిరి &mdash; ఉప్పుడు","శుభ్రమైన వడ్లను గోరువెచ్చని నీటిలో నానబెట్టి, ఆవిరి పడతాం. ఆవిరి పొట్టులోని పోషకాలను గింజలో నిలుపుతుంది &mdash; అందుకే ఉప్పుడు బియ్యం గట్టిగా, బంగారు రంగులో, అంటుకోకుండా ఉంటుంది.",["గోరువెచ్చని నీటిలో నానబెట్టడం","పోషకాలు నిలుస్తాయి","తక్కువ విరుగుడు"]],
   ["ఆరబెట్టడం, పొట్టు తీయడం &amp; మిల్లింగ్","సరైన తేమకు ఆరిన తర్వాత వడ్లు ఆధునిక రోలర్ల ద్వారా వెళ్తాయి &mdash; పొట్టు, తవుడు ఒక్కో దశలో జాగ్రత్తగా తొలగి, గింజ పూర్తిగా ఉంటుంది.",["సమంగా ఆరబెట్టడం","పొట్టు వేరు","పూర్తి గింజలు"]],
-  ["పాలిష్ &amp; గ్రేడింగ్","బియ్యాన్ని పాలిష్ చేసి, సైజు ప్రకారం గ్రేడ్ చేసి, మా జపాన్ సటాకే సార్టెక్స్ గుండా పంపుతాం — దాని కెమెరాలు విరిగిన, రంగు మారిన, ఇతర గింజలను ఏరివేస్తాయి.",["మెరుగైన పాలిష్","సైజు గ్రేడింగ్","సటాకే కలర్ సార్టింగ్"]],
+  ["పాలిష్ &amp; గ్రేడింగ్","బియ్యాన్ని శుభ్రంగా పాలిష్ చేసి, సైజు ప్రకారం గ్రేడ్ చేస్తాం &mdash; అందుకే ప్రతి బస్తాలో ఒకే పొడవు గల గింజలు.",["మెరుగైన పాలిష్","సైజు గ్రేడింగ్"]],
+  ["కలర్ సార్టెక్స్","తర్వాత బియ్యం మా కలర్ సార్టెక్స్ గుండా వెళ్తుంది. పడుతున్న గింజలను ఒక్కొక్కటిగా పరిశీలించి, రంగు మారిన, సుద్ద, విరిగిన గింజలను చిన్న గాలి దెబ్బతో బయటకు నెట్టేస్తుంది &mdash; శుభ్రమైన, సమానమైన బియ్యం మాత్రమే ప్యాకింగ్‌కు వెళ్తుంది.",["గింజ గింజ పరిశీలన","రంగు మారిన గింజలు తొలగింపు","శుభ్రమైన, సమానమైన బియ్యం"]],
   ["తూకం, సీల్, ప్యాకింగ్","కుటుంబాలు, షాపులు, క్యాటరర్ల కోసం బియ్యాన్ని తూకం వేసి 26 కేజీ, 30 కేజీ బస్తాల్లో నింపి, సీల్ చేసి, మిల్లు నుండి బయలుదేరడానికి సిద్ధం చేస్తాం.",["26 కేజీ &amp; 30 కేజీ బస్తాలు","పరిశుభ్రంగా సీల్"]],
   ["ఇంటికి","మా మిల్లు నుండి మీ వంటింటికి &mdash; మెత్తని, సువాసన గల, నిజాయితీ బియ్యం. గింజ గింజలో SSR కథ ఇదే.",["మిల్లు నుండి తాజాగా","శ్రద్ధగా డెలివరీ"]]
  ];
@@ -73,8 +75,8 @@ export const PICK = {"daily-firm":"bpt","daily-soft":"hmt","wed":"jsrs","biry":"
 
 /* Rice finder: the five varieties; li = position in the "Our rice varieties" list (0 = first) */
 export const RICE = {
-  jsrs:{li:0,name:"JSR Kolam Steam Rice",en:"Sortex-cleaned, aromatic and sizer-graded Lachkari Kolam &mdash; soft, separate grains that hold their shape. The rice families choose for weddings and functions.",
-        te:"సార్టెక్స్‌తో శుభ్రం చేసిన, సువాసన గల, సైజర్ గ్రేడెడ్ లచ్కారీ కోలం &mdash; మెత్తగా, విడివిడిగా, ఆకారం చెడని గింజలు. పెళ్లిళ్లు, శుభకార్యాలకు కుటుంబాలు ఎంచుకునే బియ్యం."},
+  jsrs:{li:0,name:"JSR Kolam Steam Rice",en:"Clean, aromatic and sizer-graded Lachkari Kolam &mdash; soft, separate grains that hold their shape. The rice families choose for weddings and functions.",
+        te:"శుభ్రం చేసిన, సువాసన గల, సైజర్ గ్రేడెడ్ లచ్కారీ కోలం &mdash; మెత్తగా, విడివిడిగా, ఆకారం చెడని గింజలు. పెళ్లిళ్లు, శుభకార్యాలకు కుటుంబాలు ఎంచుకునే బియ్యం."},
   jsro:{li:1,name:"JSR Kolam Old Raw Rice",en:"Aged raw (non-parboiled) Kolam rice. Resting the grain lets it cook up lighter and fluffier, with the gentle fragrance of a traditional kitchen.",
         te:"పాతబడిన ముడి (ఉప్పుడు కాని) కోలం బియ్యం. నిల్వ ఉంచడం వల్ల అన్నం తేలికగా, పొంగుగా, సంప్రదాయ వంటింటి సువాసనతో వస్తుంది."},
   hmt:{li:2,name:"HMT Steam Rice",en:"Premium quality HMT, parboiled the traditional way. Tasty, traditional, classic &mdash; a dependable everyday grain for homes, hotels and trade.",
@@ -102,7 +104,7 @@ export const CALL_T = {
  };
 
 /* English -> Telugu for every text written in the page (keys are the English text with spaces collapsed) */
-export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ మిల్ · హుజూర్‌నగర్, తెలంగాణ","Quality rice,":"హుజూర్‌నగర్‌లో","Quality rice":"నాణ్యమైన బియ్యం","We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత ఆధునిక మిల్లులోనే మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం — శుభ్రమైన, బంగారు రంగు, పోషకాలతో నిండిన బియ్యం మీ కోసం.","Clean":"శుభ్రపరచడం","dust, stones & chaff removed":"దుమ్ము, రాళ్లు, పొట్టు తొలగింపు","Parboiling is at the heart of our mill. Before it is milled, the paddy — still in its husk — is soaked, steamed and dried. Goodness from the husk moves into the grain and the grain sets firm, so it reaches your kitchen whole.":"ఉప్పుడు పట్టడమే మా మిల్లుకు గుండె. మిల్లింగ్‌కు ముందు, పొట్టుతో ఉన్న వడ్లను నానబెట్టి, ఆవిరి పట్టి, ఆరబెడతాం. పొట్టులోని పోషకాలు గింజలోకి చేరుతాయి, గింజ గట్టిపడుతుంది — అందుకే బియ్యం విరగకుండా మీ వంటింటికి చేరుతుంది.","Soak":"నానబెట్టడం","Paddy rests in warm water until every grain is soaked through.":"ప్రతి గింజ బాగా నానే వరకు వడ్లను గోరువెచ్చని నీటిలో ఉంచుతాం.","Steam":"ఆవిరి పట్టడం","Steam sets the grain and seals the goodness inside.":"ఆవిరి గింజను గట్టిపరిచి, పోషకాలను లోపలే నిలుపుతుంది.","Dry":"ఆరబెట్టడం","The grain is dried evenly, so it mills clean and stores well.":"గింజను సమంగా ఆరబెడతాం — అందుకే మిల్లింగ్ శుభ్రంగా జరుగుతుంది, బియ్యం ఎక్కువ కాలం నిలుస్తుంది.","Mill":"మిల్లింగ్","The husk comes off; the rice is polished, sorted on our Satake sortex and packed.":"పొట్టు తీసి, బియ్యాన్ని పాలిష్ చేసి, సటాకే సార్టెక్స్‌పై గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం.","Why parboiled rice?":"ఉప్పుడు బియ్యమే ఎందుకు?","Japanese technology":"జపాన్ సాంకేతికత","Sorted on Satake sortex":"సటాకే సార్టెక్స్‌పై ఎంపిక","Every grain passes through our Satake sortex, a colour sorter built on Japanese technology. High-speed cameras look at each grain and tiny jets of air push out the ones that don't belong, so only clean, even rice goes into your bag.":"ప్రతి గింజ మా సటాకే సార్టెక్స్ గుండా వెళ్తుంది — ఇది జపాన్ సాంకేతికతతో తయారైన కలర్ సార్టర్. వేగవంతమైన కెమెరాలు ప్రతి గింజను పరిశీలిస్తాయి, సరిపడని గింజలను చిన్న గాలి జెట్‌లు బయటకు నెట్టేస్తాయి — అందుకే మీ బస్తాలో శుభ్రమైన, సమానమైన బియ్యం మాత్రమే ఉంటాయి.","Discoloured grains out":"రంగు మారిన గింజలు తొలగింపు","Chalky & broken grains out":"సుద్ద, విరిగిన గింజలు తొలగింపు","Stones & stray seeds out":"రాళ్లు, ఇతర గింజలు తొలగింపు","More nutrition":"ఎక్కువ పోషకాలు","Vitamins and minerals from the husk stay in the grain.":"పొట్టులోని విటమిన్లు, ఖనిజాలు గింజలోనే నిలుస్తాయి.","Fewer broken grains":"తక్కువ నూక","Firm, set grains come through milling whole.":"గట్టిపడిన గింజలు మిల్లింగ్‌లో విరగకుండా నిండుగా వస్తాయి.","Cooks separate & fluffy":"అన్నం పొడిపొడిగా","Grains stay apart and don't turn sticky.":"మెతుకులు అతుక్కోకుండా విడివిడిగా ఉడుకుతాయి.","Keeps well":"ఎక్కువ కాలం నిల్వ","Parboiled rice stores longer and resists pests.":"ఉప్పుడు బియ్యం ఎక్కువ కాలం నిల్వ ఉంటుంది, పురుగు పట్టడం తక్కువ.","Parboiled paddy spread out to dry in the mill yard":"మిల్లు ఆవరణలో ఆరబెట్టిన ఉప్పుడు వడ్లు","Our rice":"మా బియ్యం",
+export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ మిల్ · హుజూర్‌నగర్, తెలంగాణ","Quality rice,":"హుజూర్‌నగర్‌లో","Quality rice":"నాణ్యమైన బియ్యం","We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత ఆధునిక మిల్లులోనే మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం — శుభ్రమైన, బంగారు రంగు, పోషకాలతో నిండిన బియ్యం మీ కోసం.","Clean":"శుభ్రపరచడం","dust, stones & chaff removed":"దుమ్ము, రాళ్లు, పొట్టు తొలగింపు","Parboiling is at the heart of our mill. Before it is milled, the paddy — still in its husk — is soaked, steamed and dried. Goodness from the husk moves into the grain and the grain sets firm, so it reaches your kitchen whole.":"ఉప్పుడు పట్టడమే మా మిల్లుకు గుండె. మిల్లింగ్‌కు ముందు, పొట్టుతో ఉన్న వడ్లను నానబెట్టి, ఆవిరి పట్టి, ఆరబెడతాం. పొట్టులోని పోషకాలు గింజలోకి చేరుతాయి, గింజ గట్టిపడుతుంది — అందుకే బియ్యం విరగకుండా మీ వంటింటికి చేరుతుంది.","Soak":"నానబెట్టడం","Paddy rests in warm water until every grain is soaked through.":"ప్రతి గింజ బాగా నానే వరకు వడ్లను గోరువెచ్చని నీటిలో ఉంచుతాం.","Steam":"ఆవిరి పట్టడం","Steam sets the grain and seals the goodness inside.":"ఆవిరి గింజను గట్టిపరిచి, పోషకాలను లోపలే నిలుపుతుంది.","Dry":"ఆరబెట్టడం","The grain is dried evenly, so it mills clean and stores well.":"గింజను సమంగా ఆరబెడతాం — అందుకే మిల్లింగ్ శుభ్రంగా జరుగుతుంది, బియ్యం ఎక్కువ కాలం నిలుస్తుంది.","Mill":"మిల్లింగ్","The husk comes off; the rice is polished, sorted and packed.":"పొట్టు తీసి, బియ్యాన్ని పాలిష్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం.","Why parboiled rice?":"ఉప్పుడు బియ్యమే ఎందుకు?","Japanese technology":"జపాన్ సాంకేతికత","Milled with Satake":"సటాకే సాంకేతికతతో మిల్లింగ్","Our rice is cleaned, polished and sorted with Japanese Satake technology, so only clean, even, whole grains go into your bag.":"మా బియ్యాన్ని జపాన్ సటాకే సాంకేతికతతో శుభ్రం చేసి, పాలిష్ చేసి, గ్రేడింగ్ చేస్తాం — అందుకే మీ బస్తాలో శుభ్రమైన, సమానమైన, విరగని గింజలు మాత్రమే ఉంటాయి.","Discoloured grains out":"రంగు మారిన గింజలు తొలగింపు","Chalky & broken grains out":"సుద్ద, విరిగిన గింజలు తొలగింపు","Stones & stray seeds out":"రాళ్లు, ఇతర గింజలు తొలగింపు","More nutrition":"ఎక్కువ పోషకాలు","Vitamins and minerals from the husk stay in the grain.":"పొట్టులోని విటమిన్లు, ఖనిజాలు గింజలోనే నిలుస్తాయి.","Fewer broken grains":"తక్కువ నూక","Firm, set grains come through milling whole.":"గట్టిపడిన గింజలు మిల్లింగ్‌లో విరగకుండా నిండుగా వస్తాయి.","Cooks separate & fluffy":"అన్నం పొడిపొడిగా","Grains stay apart and don't turn sticky.":"మెతుకులు అతుక్కోకుండా విడివిడిగా ఉడుకుతాయి.","Keeps well":"ఎక్కువ కాలం నిల్వ","Parboiled rice stores longer and resists pests.":"ఉప్పుడు బియ్యం ఎక్కువ కాలం నిల్వ ఉంటుంది, పురుగు పట్టడం తక్కువ.","Parboiled paddy spread out to dry in the mill yard":"మిల్లు ఆవరణలో ఆరబెట్టిన ఉప్పుడు వడ్లు","Our rice":"మా బియ్యం",
   "Gallery":"గ్యాలరీ",
   "Our story":"మా కథ",
   "About":"మా గురించి",
@@ -133,17 +135,17 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Mill & polish":"మిల్లింగ్ & పాలిష్",
   "on modern machines":"ఆధునిక యంత్రాలపై",
   "Sort & pack":"గ్రేడింగ్ & ప్యాకింగ్",
-  "on Japanese Satake sortex":"జపాన్ సటాకే సార్టెక్స్‌పై",
+  "ready for kitchens & trade":"ఇంటికి, వ్యాపారానికి సిద్ధం",
   "28 years":"28 ఏళ్లు",
   "of experience in the rice field":"బియ్యం రంగంలో అనుభవం",
   "100% natural":"100% సహజం",
   "No additives, ever":"ఎలాంటి కలుపులు లేవు",
-  "Satake sortex":"సటాకే సార్టెక్స్",
-  "Japanese colour sorting":"జపాన్ కలర్ సార్టింగ్",
+  "Satake technology":"సటాకే సాంకేతికత",
+  "From Japan":"జపాన్ నుండి",
   "Freshly packed":"తాజాగా ప్యాక్",
   "Sealed at the mill":"మిల్లులోనే సీల్",
   "From paddy field to your plate":"వరి పొలం నుండి మీ కంచం వరకు",
-  "Follow every grain through ten stages — the way SSR grows, gathers, parboils, mills and delivers rice.":"ప్రతి గింజ ప్రయాణాన్ని పది దశల్లో చూడండి — SSR బియ్యం ఎలా పండుతుంది, సేకరించబడుతుంది, ఉప్పుడు పడుతుంది, మిల్లింగ్ అవుతుంది, మీ దాకా చేరుతుంది.",
+  "Follow every grain through eleven stages — the way SSR grows, gathers, parboils, mills and delivers rice.":"ప్రతి గింజ ప్రయాణాన్ని పదకొండు దశల్లో చూడండి — SSR బియ్యం ఎలా పండుతుంది, సేకరించబడుతుంది, ఉప్పుడు పడుతుంది, మిల్లింగ్ అవుతుంది, మీ దాకా చేరుతుంది.",
   "Shop the rice":"బియ్యం చూడండి",
   "Delivering freshness from our mill to your table":"మా మిల్లు నుండి మీ భోజనానికి తాజాదనం",
   "From the paddy fields of Telangana to homes across the region — every bag is parboiled, milled and sorted with care at Sri Sai Ramana Parboiled Modern Rice Mill, and delivered with love.":"తెలంగాణ వరి పొలాల నుండి ఈ ప్రాంతంలోని ప్రతి ఇంటికి — ప్రతి బస్తాను శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్‌లో శ్రద్ధగా ఉప్పుడు పట్టి, మిల్లింగ్ చేసి, గ్రేడ్ చేసి, ప్రేమతో అందిస్తాం.",
@@ -182,7 +184,7 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Honest grain":"నిజాయితీ గల గింజ",
   "Clean, whole kernels with nothing added — just paddy, steam and careful milling.":"ఏమీ కలపని శుభ్రమైన, పూర్తి గింజలు — వడ్లు, ఆవిరి, జాగ్రత్తైన మిల్లింగ్ మాత్రమే.",
   "Modern & hygienic":"ఆధునికం & పరిశుభ్రం",
-  "Japanese Satake sortex machines, with machine cleaning and packing, keep every batch consistent.":"జపాన్ సటాకే సార్టెక్స్ యంత్రాలు, యంత్రాలతో శుభ్రపరచడం, ప్యాకింగ్ వల్ల ప్రతి బ్యాచ్ ఒకే నాణ్యతతో ఉంటుంది.",
+  "Machine-assisted cleaning, sorting and packing keep every batch consistent.":"యంత్రాలతో శుభ్రపరచడం, గ్రేడింగ్, ప్యాకింగ్ వల్ల ప్రతి బ్యాచ్ ఒకే నాణ్యతతో ఉంటుంది.",
   "Rooted locally":"స్థానికంగా వేళ్లూనుకుని",
   "We work with farmers and families from Miryalaguda, Kodad and the surrounding villages.":"మిర్యాలగూడ, కోదాడ మరియు చుట్టుపక్కల గ్రామాల రైతులు, కుటుంబాలతో కలిసి పనిచేస్తాం.",
   "Frequently asked questions":"తరచుగా అడిగే ప్రశ్నలు",

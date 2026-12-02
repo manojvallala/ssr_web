@@ -6,9 +6,9 @@ const STEPS = [
   ['01', 'Soak', 'Paddy rests in warm water until every grain is soaked through.'],
   ['02', 'Steam', 'Steam sets the grain and seals the goodness inside.'],
   ['03', 'Dry', 'The grain is dried evenly, so it mills clean and stores well.'],
-  ['04', 'Mill', 'The husk comes off; the rice is polished, sorted on our Satake sortex and packed.'],
+  ['04', 'Mill', 'The husk comes off; the rice is polished, sorted and packed.'],
 ];
-/* the colour sorter (what people in the trade call a "sortex") */
+/* what Japanese Satake technology does for the grain */
 const SORTS = ['Discoloured grains out', 'Chalky & broken grains out', 'Stones & stray seeds out'];
 const WHY = [
   ['More nutrition', 'Vitamins and minerals from the husk stay in the grain.'],
@@ -38,8 +38,8 @@ export default function Parboiled() {
         <div className="sat rvl">
           <div>
             <span className="pbk">{tr('Japanese technology')}</span>
-            <h3>{tr('Sorted on Satake sortex')}</h3>
-            <p>{tr("Every grain passes through our Satake sortex, a colour sorter built on Japanese technology. High-speed cameras look at each grain and tiny jets of air push out the ones that don't belong, so only clean, even rice goes into your bag.")}</p>
+            <h3>{tr('Milled with Satake')}</h3>
+            <p>{tr('Our rice is cleaned, polished and sorted with Japanese Satake technology, so only clean, even, whole grains go into your bag.')}</p>
           </div>
           <ul>
             {SORTS.map((x) => <li key={x}><Icon name="check" />{tr(x)}</li>)}
