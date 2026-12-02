@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { useLang } from '../i18n.jsx';
 import { SMALL, VIDEO_OK, vsrc, want } from '../media.js';
 import Video from './Video.jsx';
+import { Seal } from './Tagline.jsx';
 
-const STEPS = [['1', 'Buy paddy', 'from local farmers'], ['2', 'Parboil', 'soak & steam the grain'], ['3', 'Mill & polish', 'on modern machines'], ['4', 'Sort & pack', 'ready for kitchens & trade']];
-const POINTS = ['Parboiled rice', 'Wholesale supply', 'Custom milling', '28 years in the rice field'];
+const STEPS = [['1', 'Buy paddy', 'from local farmers'], ['2', 'Clean', 'dust, stones & chaff removed'], ['3', 'Mill & polish', 'on modern machines'], ['4', 'Sort & pack', 'on Japanese Satake sortex']];
+const POINTS = ['Quality rice', 'Wholesale supply', 'Custom milling', '28 years in the rice field'];
 
 export default function Hero() {
   const { tr } = useLang();
@@ -44,10 +45,10 @@ export default function Hero() {
       <div className="hshade"></div>
       <div className="hg">
         <div className="hl">
-          <span className="pill"><i></i>{tr('Sri Sai Ramana Parboiled Modern Rice Mill · SSR')}</span>
-          <h1>{tr('Parboiled rice, ')}<em>{tr('milled fresh')}</em>{tr(' in Huzur Nagar.')}</h1>
-          <p>{tr('We buy paddy from local farmers and turn it into clean, golden, nutritious rice — parboiled, milled, sorted and packed at our own modern mill.')}</p>
-          <div className="hb"><a className="btn" href="#story-intro">{tr('See how we make it')}</a><a className="btn o" href="#visit">{tr('Visit the mill')}</a></div>
+          <span className="pill"><i></i>{tr('SSR Rice Mill · Huzur Nagar, Telangana')}</span>
+          <h1>{tr('Quality rice, ')}<em>{tr('milled fresh')}</em>{tr(' in Huzur Nagar.')}</h1>
+          <p>{tr('We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.')}</p>
+          <div className="hb"><a className="btn" href="#story-intro">{tr('See how we make it')}</a><a className="btn o" href="#visit">{tr('Visit the mill')}</a><Seal /></div>
           <ul className="hw">{POINTS.map((p) => <li key={p}>{tr(p)}</li>)}</ul>
         </div>
       </div>

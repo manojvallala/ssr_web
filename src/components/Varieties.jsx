@@ -1,5 +1,6 @@
 import { useLang } from '../i18n.jsx';
 import { Icon } from './Icons.jsx';
+import Certs from './Certs.jsx';
 
 const VARIETIES = ['JSR Kolam Steam Rice', 'JSR Kolam Old Raw Rice', 'HMT Steam', 'Jeera Rice', 'BPT Sona Masuri Steam Rice'];
 const SSR_PACKS = [
@@ -8,6 +9,7 @@ const SSR_PACKS = [
   ['pack-pink.webp', 'SSR JSR Lachkari Wada Kolam Rice pink pack', 'Lachkari Wada Kolam Rice', 'Premium Quality · Pink pack'],
   ['pack-wada-kolam.webp', 'SSR Wada Kolam Rice pack', 'Wada Kolam Rice', 'Tasty · Traditional · Classic'],
 ];
+const SIZES = ['26 kg', '30 kg'];   // every pack comes in both sizes
 const APLUS_PACKS = [['pack-a-plus.webp', 'A+ JSR Sizer Lachkari Kolam Rice pack', 'A+ Lachkari Kolam Rice', 'JSR Sizer Lachkari Kolam Rice · Premium Quality']];
 
 function Pack({ p }) {
@@ -16,6 +18,7 @@ function Pack({ p }) {
     <article className="pk rvl">
       <div className="im"><img src={`assets/pics/web/${p[0]}`} alt={ta(p[1])} loading="lazy" /></div>
       <h3>{tr(p[2])}</h3><p>{tr(p[3])}</p>
+      <ul className="pkw" aria-label={ta('Available in 26 kg and 30 kg packs')}>{SIZES.map((s) => <li key={s}>{tr(s)}</li>)}</ul>
     </article>
   );
 }
@@ -39,7 +42,8 @@ export default function Varieties() {
             <div className="packs">{APLUS_PACKS.map((p) => <Pack key={p[0]} p={p} />)}</div>
           </div>
         </div>
-        <p className="packnote rvl">{tr('Ask at the mill for pack sizes and the full range. ')}<a href="#visit">{tr('Contact us ')}<Icon name="arrow-right" /></a></p>
+        <p className="packnote rvl">{tr('Every variety comes in 26 kg and 30 kg packs. Ask at the mill for the full range. ')}<a href="#visit">{tr('Contact us ')}<Icon name="arrow-right" /></a></p>
+        <Certs />
       </div>
     </section>
   );

@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { CALL_T } from '../data/content.js';
-import { PHONE_SHOW, PHONE_TEL, WA_NUMBER } from '../data/config.js';
+import { PHONE_SHOW, PHONE_TEL, PHONE2_SHOW, PHONE2_TEL, WA_NUMBER } from '../data/config.js';
+
+const SHOW = { [PHONE_TEL]: PHONE_SHOW, [PHONE2_TEL]: PHONE2_SHOW };
 import { useLang } from '../i18n.jsx';
 import { dec, IS_MOBILE } from '../util.js';
 import { Icon } from './Icons.jsx';
@@ -24,10 +26,12 @@ export default function CallDialog() {
   const [hidden, setHidden] = useState(true);
   const [on, setOn] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [tel, setTel] = useState(PHONE_TEL);   // the number that was clicked
   const box = useRef(null), opener = useRef(null), hideT = useRef(0), copyT = useRef(0), wantFocus = useRef(false);
 
   const open = useCallback((a) => {
     clearTimeout(hideT.current); opener.current = a;
+    const n = (a.getAttribute('href') || '').slice(4); setTel(SHOW[n] ? n : PHONE_TEL); setCopied(false);
     setBuilt(true); setHidden(false); wantFocus.current = true;
     document.documentElement.classList.add('cdlg-on');
     requestAnimationFrame(() => setOn(true));
@@ -67,7 +71,7 @@ export default function CallDialog() {
       else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
     }
   };
-  const onCopy = () => copyText(PHONE_SHOW).then(() => {
+  const onCopy = () => copyText(SHOW[tel]).then(() => {
     setCopied(true); clearTimeout(copyT.current); copyT.current = setTimeout(() => setCopied(false), 2200);
   });
 
@@ -79,12 +83,12 @@ export default function CallDialog() {
         <button type="button" className="cdlg-x" data-close="" aria-label={t.close}>×</button>
         <span className="cdlg-ic"><Icon name="phone" /></span>
         <h3 id="cdlg-t">{dec(t.title)}</h3>
-        <a className="cdlg-num" href={'tel:' + PHONE_TEL}>{PHONE_SHOW}</a>
+        <a className="cdlg-num" href={'tel:' + tel}>{SHOW[tel]}</a>
         <p className="cdlg-note">{dec(t.note)}</p>
         <div className="cdlg-act">
           <button type="button" className={copied ? 'cdlg-copy ok' : 'cdlg-copy'} onClick={onCopy}><Icon name="check" /><span>{copied ? t.copied : t.copy}</span></button>
           <a className="cdlg-wa" target="_blank" rel="noopener" href={`https://wa.me/${WA_NUMBER}?text=` + encodeURIComponent(t.msg)}><Icon name="whatsapp" /><span>{t.wa}</span></a>
-          <a className="cdlg-app" href={'tel:' + PHONE_TEL}><Icon name="phone" /><span>{t.app}</span></a>
+          <a className="cdlg-app" href={'tel:' + tel}><Icon name="phone" /><span>{t.app}</span></a>
         </div>
       </div>
     </div>,

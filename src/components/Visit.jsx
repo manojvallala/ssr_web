@@ -1,4 +1,4 @@
-import { EMAIL, MAP_EMBED, MAPS_URL, PHONE_TEL, PHONE_TEXT } from '../data/config.js';
+import { EMAIL, MAP_EMBED, MAPS_URL, PHONE_TEL, PHONE_TEXT, PHONE2_TEL, PHONE2_TEXT } from '../data/config.js';
 import { useLang } from '../i18n.jsx';
 import { mailHref } from '../contact.js';
 import { Icon } from './Icons.jsx';
@@ -21,6 +21,7 @@ export default function Visit() {
           <address>{tr('Sri Sai Ramana Parboiled Modern Rice Mill')}<br />{tr('Miryalaguda – Kodad Rd,')}<br />{tr('Opposite HP Petrol Bunk,')}<br />{tr('Huzur Nagar, Telangana 508204')}</address>
           <p className="ct">
             <a href={'tel:' + PHONE_TEL}><Icon name="phone" />{' ' + PHONE_TEXT}</a>
+            <a href={'tel:' + PHONE2_TEL}><Icon name="phone" />{' ' + PHONE2_TEXT}</a>
             <MailLink place="visit" lang={lang} />
             <a className="wa" href={wa(WA_VISIT)} target="_blank" rel="noopener" aria-label={ta('Chat with us on WhatsApp (opens in a new tab)')}><Icon name="whatsapp" />{tr(' Chat on WhatsApp')}</a>
           </p>

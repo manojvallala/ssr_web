@@ -7,12 +7,14 @@ import Hero from './components/Hero.jsx';
 import Trust from './components/Trust.jsx';
 import StoryIntro from './components/StoryIntro.jsx';
 import Story from './components/Story.jsx';
+import Tagline from './components/Tagline.jsx';
 import About from './components/About.jsx';
 import RiceFinder from './components/RiceFinder.jsx';
 import Varieties from './components/Varieties.jsx';
 import Gallery from './components/Gallery.jsx';
 import Band from './components/Band.jsx';
 import OurPromise from './components/Promise.jsx';
+import Parboiled from './components/Parboiled.jsx';
 import Faq from './components/Faq.jsx';
 import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
@@ -32,12 +34,14 @@ function Page() {
         <Trust />
         <StoryIntro />
         <Story />
+        <Tagline />
         <About />
         <RiceFinder />
         <Varieties />
         <Gallery />
         <Band />
         <OurPromise />
+        <Parboiled />
         <Faq />
         <Visit />
       </main>

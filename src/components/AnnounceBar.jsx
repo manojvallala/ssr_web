@@ -3,11 +3,10 @@ import { ANNOUNCE, ANNOUNCE_TE } from '../data/content.js';
 import { useLang } from '../i18n.jsx';
 import { dec } from '../util.js';
 
-/* one item: plain text, or text with an <a href="...">...</a> link inside (e.g. tap-to-call) */
+/* one item: plain text, or text with <a href="...">...</a> links inside (e.g. tap-to-call, one per phone number) */
 function Item({ html }) {
-  const m = html.match(/^(.*?)<a href="([^"]+)">(.*?)<\/a>(.*)$/);
-  if (!m) return dec(html);
-  return <>{dec(m[1])}<a href={m[2]}>{dec(m[3])}</a>{m[4] ? dec(m[4]) : null}</>;
+  const parts = html.split(/<a href="([^"]+)">(.*?)<\/a>/);   // text, href, label, text, href, label, ..., text
+  return parts.map((p, k) => (k % 3 === 1 ? <a key={k} href={p}>{dec(parts[k + 1])}</a> : k % 3 === 0 && p ? <Fragment key={k}>{dec(p)}</Fragment> : null));
 }
 
 export default function AnnounceBar() {
