@@ -563,3 +563,13 @@ html[lang=te] .ftag{font-family:'Noto Serif Telugu',serif;font-style:normal;font
 .fcert{display:flex!important;align-items:center;flex-wrap:wrap;gap:10px 22px;margin-top:16px}.fcert>span{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
 .fcert .fssai{width:48px;color:#e9e3d2}.fcert .vegm{width:20px;height:20px;border-width:2px}.fcert .vegm i{width:9px;height:9px}
 @media(max-width:560px){.certs{flex-direction:column;align-items:stretch}}
+/* "Our promise" follows the green band directly: give it room to breathe */
+.band + section{padding-top:clamp(56px,9vh,100px)!important}
+/* phones: thumb-sized tap areas for the phone numbers, email and footer links (looks the same, easier to hit) */
+@media(max-width:760px){
+ .ct{gap:0}.ct a{padding:9px 0}
+ .fct{line-height:1.5}.fct a{display:inline-block;padding:9px 0}
+ footer .fg>div>a{padding:9px 0;margin:0}
+}
+/* menu links / anchors: stop sections hiding under the sticky header */
+html{scroll-padding-top:calc(var(--hdh,84px) + 8px)}
