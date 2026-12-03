@@ -1,5 +1,5 @@
 import { LangProvider } from './i18n.jsx';
-import { useReveal, useVideoSpeed } from './hooks/usePageEffects.js';
+import { useReveal, useScrollUI, useVideoSpeed } from './hooks/usePageEffects.js';
 import { IconSprite } from './components/Icons.jsx';
 import AnnounceBar from './components/AnnounceBar.jsx';
 import Header from './components/Header.jsx';
@@ -20,14 +20,17 @@ import Faq from './components/Faq.jsx';
 import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
 import CallDialog from './components/CallDialog.jsx';
+import ActionBar from './components/ActionBar.jsx';
 
 /* The loading screen lives in index.html (it must show before this code has loaded). */
 function Page() {
   useVideoSpeed();
   useReveal();
+  useScrollUI();
   return (
     <>
       <IconSprite />
+      <div className="sprog" id="sprog" aria-hidden="true"></div>
       <AnnounceBar />
       <Header />
       <main id="top">
@@ -48,6 +51,7 @@ function Page() {
         <Visit />
       </main>
       <Footer />
+      <ActionBar />
       <CallDialog />
     </>
   );

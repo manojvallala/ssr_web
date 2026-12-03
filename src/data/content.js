@@ -200,6 +200,7 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Sri Sai Ramana Parboiled Modern Rice Mill (SSR)":"శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్ (SSR)",
   "Menu":"మెనూ",
   "Close menu":"మెనూ మూసివేయండి",
+  "Call":"కాల్","WhatsApp":"వాట్సాప్","Quick contact":"త్వరిత సంప్రదింపు","Read more":"ఇంకా చదవండి","Show less":"తక్కువ చూపించు",
   "Previous picture":"ముందటి చిత్రం","Previous chapter":"ముందటి అధ్యాయం","Next chapter":"తర్వాతి అధ్యాయం",
   "Next picture":"తర్వాతి చిత్రం",
   "Varieties we make":"మేము తయారుచేసే రకాలు",

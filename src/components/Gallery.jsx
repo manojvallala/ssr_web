@@ -29,7 +29,7 @@ const ORG = [['30%', '35%'], ['70%', '40%'], ['50%', '75%'], ['25%', '65%'], ['7
    Previous/next arrows (and swipe on phones, arrow keys) let visitors move themselves; autoplay carries on from there. */
 export default function Gallery() {
   const { tr, ta } = useLang();
-  const gal = useRef(null), stage = useRef(null), api = useRef({});
+  const gal = useRef(null), stage = useRef(null), api = useRef({}), num = useRef(null), bar = useRef(null);
 
   useEffect(() => {
     const g = gal.current, st = stage.current, sl = [...st.querySelectorAll('.gsl')], N = sl.length;
@@ -41,6 +41,8 @@ export default function Gallery() {
     const go = (i) => {
       i = (i + N) % N; if (i === cur) return;
       const prev = sl[cur]; cur = i; t = 0; load(i); load(i + 1); load(i - 1);
+      if (num.current) num.current.textContent = String(i + 1).padStart(2, '0');
+      if (bar.current) bar.current.style.transform = 'scaleX(0)';
       sl.forEach((f, j) => f.classList.toggle('on', j === i)); run(sl[i]);
       /* reset the previous picture's drift once it has faded out */
       later.push(setTimeout(() => { if (prev !== sl[cur]) prev.classList.remove('run'); }, 1800));
@@ -49,7 +51,7 @@ export default function Gallery() {
     const state = () => st.classList.toggle('paused', !playing());
     const tick = (now) => {
       const dt = last ? Math.min(now - last, 100) : 0; last = now;
-      if (playing()) { t += dt; if (t >= DUR) go(cur + 1); }
+      if (playing()) { t += dt; if (t >= DUR) go(cur + 1); else if (bar.current) bar.current.style.transform = 'scaleX(' + (t / DUR).toFixed(4) + ')'; }
       raf = requestAnimationFrame(tick);
     };
     api.current = { prev: () => go(cur - 1), next: () => go(cur + 1) };
@@ -86,6 +88,8 @@ export default function Gallery() {
                 <img className={pan === 'x' ? 'pan panx' : pan ? 'pan' : undefined} data-src={`assets/pics/web/${file}`} alt={ta(alt)} decoding="async" />
               </figure>
             ))}
+            <span className="gcount" aria-hidden="true"><b ref={num}>01</b> / {String(PICS.length).padStart(2, '0')}</span>
+            <div className="gbar" aria-hidden="true"><i ref={bar}></i></div>
             <button className="gnv pv" type="button" aria-label={ta('Previous picture')} onClick={() => api.current.prev()}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
             <button className="gnv nx" type="button" aria-label={ta('Next picture')} onClick={() => api.current.next()}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
           </div>
