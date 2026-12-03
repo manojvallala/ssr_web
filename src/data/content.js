@@ -95,6 +95,13 @@ export const MAIL = {
         te:["వెబ్‌సైట్ నుండి విచారణ – SSR రైస్ మిల్","నమస్తే SSR రైస్ మిల్,\n\nమీ వెబ్‌సైట్ చూశాను. ఈ విషయం గురించి మాట్లాడాలి:\n\n\nపేరు:\nఫోన్:\n\nధన్యవాదాలు."]}
  };
 
+/* Rice bag enquiry sheet ("Our rice varieties"): {RICE} = the rice as named on the bag. The message is head, the rice,
+   pack size, number of bags, ask, thanks; the email adds the form lines (components/Enquiry.jsx) */
+export const ENQ = {
+  en:{"cta":"Enquire","aria":"Enquire about {RICE}","kicker":"Price & availability enquiry","size":"Pack size","qty":"Number of bags","less":"One bag less","more":"One bag more","prev":"Your message","pick":"Choose a pack size first","wa":"Send on WhatsApp","mail":"Send by email","note":"Opens with this message ready to send.","close":"Close","head":"Hello SSR Rice Mill,\nI would like to enquire about this rice:","lrice":"Rice","ask":"Please share the price and availability.","thanks":"Thank you.","sub":"Rice enquiry – {RICE} – SSR Rice Mill","form":"Name:\nPhone:\nLocation:"},
+  te:{"cta":"వివరాలు అడగండి","aria":"{RICE} గురించి అడగండి","kicker":"ధర, లభ్యత విచారణ","size":"బస్తా బరువు","qty":"బస్తాల సంఖ్య","less":"ఒక బస్తా తగ్గించండి","more":"ఒక బస్తా పెంచండి","prev":"మీ సందేశం","pick":"ముందుగా బస్తా బరువు ఎంచుకోండి","wa":"వాట్సాప్‌లో పంపండి","mail":"ఈమెయిల్‌లో పంపండి","note":"ఈ సందేశం సిద్ధంగా తెరుచుకుంటుంది — పంపితే చాలు.","close":"మూసివేయండి","head":"నమస్తే SSR రైస్ మిల్,\nఈ బియ్యం గురించి తెలుసుకోవాలనుకుంటున్నాను:","lrice":"బియ్యం","ask":"దయచేసి ధర, లభ్యత వివరాలు పంపండి.","thanks":"ధన్యవాదాలు.","sub":"బియ్యం విచారణ – {RICE} – SSR రైస్ మిల్","form":"పేరు:\nఫోన్:\nఊరు:"}
+ };
+
 /* Laptop call panel texts */
 export const CALL_T = {
   en:{title:"Call SSR Rice Mill",note:"You&rsquo;re on a computer &mdash; dial this number from your phone, or:",copy:"Copy number",copied:"Number copied",wa:"Chat on WhatsApp",app:"Call with an app on this computer",close:"Close",

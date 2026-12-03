@@ -2,24 +2,13 @@ import { useEffect, useRef } from 'react';
 import { GALLERY_SECONDS } from '../data/config.js';
 import { useLang } from '../i18n.jsx';
 
-/* our own mill first, then the SSR brand pictures.
+/* real photos of our rice mill only (no advertising posters).
    pan: tall pictures pan top -> bottom ('x': wide ones pan left -> right) instead of zooming, so nothing is left out */
 const PICS = [
   ['ssr-mill-building.jpg', 'The SSR rice mill building in Huzur Nagar', 'x'],
   ['ssr-mill-hall.jpg', 'Inside our mill: the milling hall and its machinery floors'],
   ['ssr-dryer-towers.jpg', 'Our paddy dryer and elevator towers', true],
   ['ssr-milling-machines.jpg', 'Rice milling machines on our mill floor'],
-  ['brand-farmer.jpg', 'Rooted in hard work, delivered with quality: a farmer with fresh paddy and the SSR rice range', true],
-  ['brand-family-of-packs.jpg', 'Cultivating generations of taste: the full SSR rice range'],
-  ['brand-natures-finest.jpg', "Nature's finest, perfected for you"],
-  ['brand-goodness.jpg', 'Every grain filled with goodness'],
-  ['brand-family-table.jpg', 'Share moments that matter, one warm bowl at a time'],
-  ['brand-pure.jpg', 'From our paddy, purest on your plate'],
-  ['brand-hmt-kitchen.jpg', 'Every grain, a taste of tradition: SSR HMT Rice'],
-  ['brand-tradition.jpg', 'A tradition of taste'],
-  ['brand-roots.jpg', "Nurture your roots, taste the soil's best"],
-  ['brand-perfect-grain.jpg', 'Choose the perfect grain for every occasion'],
-  ['brand-harvest-happiness.jpg', 'Taste tradition, harvest happiness'],
 ];
 const DUR = Math.max(3, GALLERY_SECONDS) * 1000;
 /* a different drift for each picture so it feels like camera movement */
