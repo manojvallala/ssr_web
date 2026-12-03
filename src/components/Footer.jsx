@@ -7,6 +7,18 @@ import Social from './Social.jsx';
 
 const WA_FOOT = 'https://wa.me/919963083339?text=Hello%20SSR%20Rice%20Mill%2C%20I%20found%20your%20website%20and%20have%20an%20enquiry.%20Please%20get%20in%20touch%20with%20me.';
 
+/* "Crafted with ♥ by Brisk Collective": one sentence per language with the heart and the link as placeholders,
+   so each language keeps its own word order (the verb comes last in Telugu, Hindi and Kannada) */
+const MAKER_URL = 'https://www.briskcollective.space/';
+function Credit() {
+  const { tr, ta } = useLang();
+  return tr('Crafted with {heart} by {brisk}').split(/(\{heart\}|\{brisk\})/).map((part, i) => {
+    if (part === '{heart}') return <Icon key={i} name="heart" className="ic fb-h" />;
+    if (part === '{brisk}') return <a key={i} href={MAKER_URL} target="_blank" rel="noopener" aria-label={ta('Brisk Collective (opens in a new tab)')}>Brisk Collective</a>;
+    return part;
+  });
+}
+
 export default function Footer() {
   const { tr, ta, wa, lang } = useLang();
   return (
@@ -36,7 +48,7 @@ export default function Footer() {
           <a href="#story-intro">{tr('Our story')}</a><a href="#founder">{tr('Our founder')}</a><a href="#faq">{tr('FAQ')}</a><a target="_blank" rel="noopener" href={MAPS_URL}>{tr('Directions')}</a>
         </div>
       </div>
-      <div className="fb">{tr('© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved. Crafted with ')}<Icon name="heart" style={{ color: '#e3b04b', fill: 'currentColor', width: '1em', height: '1em' }} />{tr(' in Huzur Nagar, Telangana')}</div>
+      <div className="fb">{tr('© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved.')} <Credit /></div>
     </footer>
   );
 }

@@ -202,8 +202,8 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Huzur Nagar, Telangana 508204":"హుజూర్‌నగర్, తెలంగాణ 508204",
   "Chat on WhatsApp":"వాట్సాప్‌లో చాట్ చేయండి",
   "Premium parboiled rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.":"రోజువారీ భోజనాలకు, ప్రత్యేక సందర్భాలకు శ్రద్ధగా మిల్లింగ్ చేసిన ప్రీమియం ఉప్పుడు బియ్యం. నమ్మదగిన గింజ, నేరుగా మిల్లు నుండి.",
-  "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved. Crafted with":"© 2026 శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్. సర్వ హక్కులు ప్రత్యేకించబడ్డాయి. రూపొందించినది",
-  "in Huzur Nagar, Telangana":"హుజూర్‌నగర్, తెలంగాణలో",
+  "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved.":"© 2026 శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్. సర్వ హక్కులు ప్రత్యేకించబడ్డాయి.","Crafted with {heart} by {brisk}":"ప్రేమతో {heart} {brisk} రూపొందించింది","Brisk Collective (opens in a new tab)":"Brisk Collective (కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)",
+  
   "Sri Sai Ramana Parboiled Modern Rice Mill (SSR)":"శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్ (SSR)",
   "Menu":"మెనూ",
   "Close menu":"మెనూ మూసివేయండి",

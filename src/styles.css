@@ -131,7 +131,7 @@ footer{background:var(--ink);color:#e9e3d2;padding:70px var(--pad) 28px}
 .fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
 footer h4{font-family:'Cormorant Garamond';font-size:24px;font-weight:600;margin-bottom:14px;color:var(--gold)}
 footer p,footer a{font-size:14px;opacity:.75;display:block;margin-bottom:8px}footer a:hover{opacity:1}
-.fb{margin:46px 0 0;padding-top:22px;border-top:1px solid #ffffff1f;font-size:13px;opacity:.6;text-align:center}
+.fb{margin:46px 0 0;padding-top:22px;border-top:1px solid #ffffff1f;font-size:13px;color:#e9e3d29e;text-align:center}
 /* story */
 .sintro{padding:11vh 0 7vh;text-align:center}
 .sstory{position:relative}
@@ -818,3 +818,13 @@ html:is([lang=te],[lang=hi],[lang=kn]) .enq-k{letter-spacing:.02em;text-transfor
 }
 @media(max-width:760px) and (max-height:700px){.enq-im{flex-basis:60px;height:72px}.enq-l{margin-top:14px}.enq-msg{font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){.enq-box,.enq-bg{transition-duration:.01s}.enq-sz.bad{animation:none}}
+/* ---------- footer credit: "Crafted with ♥ by Brisk Collective" ---------- */
+.fb-h{width:1em;height:1em;color:var(--gold);fill:currentColor;vertical-align:-.14em;margin:0 .12em}
+footer .fb a{display:inline;margin:0;font-size:inherit;opacity:1;color:#f4efe3;font-weight:500;white-space:nowrap;text-decoration:none;padding-bottom:1px;
+ background:linear-gradient(var(--gold),var(--gold)) 0 100%/100% 1px no-repeat;transition:color .3s,background-size .35s}
+footer .fb a:hover{color:var(--gold);background-size:0 1px;background-position:100% 100%}
+footer .fb a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+/* the heart beats while the studio's name is hovered */
+.fb:has(a:hover) .fb-h{animation:fbbeat 1s ease-in-out infinite}
+@keyframes fbbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.28)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.fb:has(a:hover) .fb-h{animation:none}}

@@ -135,8 +135,8 @@ export default {
     "Huzur Nagar, Telangana 508204":"ಹುಜೂರ್‌ನಗರ, ತೆಲಂಗಾಣ 508204",
     "Chat on WhatsApp":"ವಾಟ್ಸ್‌ಆ್ಯಪ್‌ನಲ್ಲಿ ಚಾಟ್ ಮಾಡಿ",
     "Premium parboiled rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.":"ದಿನನಿತ್ಯದ ಊಟಕ್ಕೂ ವಿಶೇಷ ಸಂದರ್ಭಗಳಿಗೂ ಕಾಳಜಿಯಿಂದ ಮಿಲ್ ಮಾಡಿದ ಪ್ರೀಮಿಯಂ ಕುಚ್ಚಲಕ್ಕಿ. ನಂಬಬಹುದಾದ ಕಾಳು, ನೇರವಾಗಿ ಮಿಲ್‌ನಿಂದ.",
-    "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved. Crafted with":"© 2026 ಶ್ರೀ ಸಾಯಿ ರಮಣ ಪಾರ್‌ಬಾಯ್ಲ್ಡ್ ಮಾಡರ್ನ್ ರೈಸ್ ಮಿಲ್. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ. ರೂಪಿಸಿದ್ದು",
-    "in Huzur Nagar, Telangana":"ಹುಜೂರ್‌ನಗರ, ತೆಲಂಗಾಣದಲ್ಲಿ",
+    "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved.":"© 2026 ಶ್ರೀ ಸಾಯಿ ರಮಣ ಪಾರ್‌ಬಾಯ್ಲ್ಡ್ ಮಾಡರ್ನ್ ರೈಸ್ ಮಿಲ್. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.","Crafted with {heart} by {brisk}":"ಪ್ರೀತಿಯಿಂದ {heart} {brisk} ರೂಪಿಸಿದೆ","Brisk Collective (opens in a new tab)":"Brisk Collective (ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ)",
+    
     "Sri Sai Ramana Parboiled Modern Rice Mill (SSR)":"ಶ್ರೀ ಸಾಯಿ ರಮಣ ಪಾರ್‌ಬಾಯ್ಲ್ಡ್ ಮಾಡರ್ನ್ ರೈಸ್ ಮಿಲ್ (SSR)",
     "Menu":"ಮೆನು",
     "Close menu":"ಮೆನು ಮುಚ್ಚಿ",

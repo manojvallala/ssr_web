@@ -135,8 +135,8 @@ export default {
     "Huzur Nagar, Telangana 508204":"हुज़ूरनगर, तेलंगाना 508204",
     "Chat on WhatsApp":"व्हाट्सऐप पर चैट करें",
     "Premium parboiled rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.":"रोज़ के खाने और ख़ास मौकों के लिए ध्यान से तैयार प्रीमियम उसना चावल। भरोसे का दाना, सीधे मिल से।",
-    "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved. Crafted with":"© 2026 श्री साई रमण पारबॉयल्ड मॉडर्न राइस मिल। सर्वाधिकार सुरक्षित। हुज़ूरनगर, तेलंगाना में",
-    "in Huzur Nagar, Telangana":"से बनाया गया",
+    "© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved.":"© 2026 श्री साई रमण पारबॉयल्ड मॉडर्न राइस मिल। सर्वाधिकार सुरक्षित।","Crafted with {heart} by {brisk}":"प्यार {heart} से {brisk} ने बनाया","Brisk Collective (opens in a new tab)":"Brisk Collective (नए टैब में खुलेगा)",
+    
     "Sri Sai Ramana Parboiled Modern Rice Mill (SSR)":"श्री साई रमण पारबॉयल्ड मॉडर्न राइस मिल (SSR)",
     "Menu":"मेन्यू",
     "Close menu":"मेन्यू बंद करें",
