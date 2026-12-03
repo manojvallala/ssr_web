@@ -1,5 +1,4 @@
 import { useRef, useState } from 'react';
-import { FAQS, FAQS_TE } from '../data/content.js';
 import { useLang } from '../i18n.jsx';
 
 function Item({ q, a }) {
@@ -15,8 +14,8 @@ function Item({ q, a }) {
 }
 
 export default function Faq() {
-  const { tr, te, lang } = useLang();
-  const list = te ? FAQS_TE : FAQS;
+  const { tr, lang, P } = useLang();
+  const list = P.FAQS;
   return (
     <section id="faq" style={{ paddingTop: 0 }}>
       <div className="wrap">

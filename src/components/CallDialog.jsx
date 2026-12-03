@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { CALL_T } from '../data/content.js';
 import { PHONE_SHOW, PHONE_TEL, PHONE2_SHOW, PHONE2_TEL, WA_NUMBER } from '../data/config.js';
 
 const SHOW = { [PHONE_TEL]: PHONE_SHOW, [PHONE2_TEL]: PHONE2_SHOW };
@@ -20,8 +19,8 @@ function copyText(s) {
 /* Phone numbers. Phones: tel: links open the dialler as normal. Laptops: clicking any phone number opens this
    panel instead (copy number, WhatsApp, or call with an app such as Phone Link / FaceTime). Built on first use. */
 export default function CallDialog() {
-  const { lang } = useLang();
-  const t = CALL_T[lang];
+  const { P } = useLang();
+  const t = P.CALL_T;
   const [built, setBuilt] = useState(false);
   const [hidden, setHidden] = useState(true);
   const [on, setOn] = useState(false);

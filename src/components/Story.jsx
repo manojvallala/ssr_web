@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { CH, CH_TE } from '../data/content.js';
+import { CH } from '../data/content.js';
 import { useLang } from '../i18n.jsx';
-import { dec, reducedMotion } from '../util.js';
+import { dec } from '../util.js';
 import { SMALL, VIDEO_OK, unload, want } from '../media.js';
 import { Icon } from './Icons.jsx';
 import Video from './Video.jsx';
@@ -18,7 +18,7 @@ const label = (s) => s.replace(/&[a-z]+;/g, ' ');
 const ring = (d) => ((d % N) + N) % N;   // 0 = this chapter, 1 = next, N-1 = previous
 
 export default function Story() {
-  const { te, tr, ta } = useLang();
+  const { P, tr, ta } = useLang();
   const root = useRef(null), media = useRef(null), bar = useRef(null), vids = useRef([]);
   const [i, setI] = useState(0);
   const cur = useRef(0), near = useRef(false), vis = useRef(false), hover = useRef(false);
@@ -57,7 +57,7 @@ export default function Story() {
     const tick = (now) => {
       const dt = last ? Math.min(now - last, 100) : 0; last = now;
       const c = clock.current;
-      if (vis.current && !document.hidden && !hover.current && !reducedMotion()) {
+      if (vis.current && !document.hidden && !hover.current) {
         c.t += dt;
         if (c.t >= c.dur) go(cur.current + 1, false);
         else if (bar.current) bar.current.style.width = (c.t / c.dur) * 100 + '%';
@@ -97,7 +97,7 @@ export default function Story() {
     };
   }, [go]);
 
-  const list = te ? CH_TE : CH;
+  const list = P.CH;
   return (
     <section className="sstory" id="story" ref={root} style={{ padding: 0 }} role="region" aria-roledescription="carousel" aria-label={ta('From paddy field to your plate')}>
       <div className="stage">
@@ -105,7 +105,7 @@ export default function Story() {
           {list.map((c, k) => (
             <div className={k === i ? 'st on' : 'st'} key={k} aria-hidden={k !== i}>
               <div className="snum">{pad(k)}</div>
-              <span className="sk">{te ? 'అధ్యాయం ' + pad(k) + ' / ' + N : 'Chapter ' + pad(k) + ' of ' + N}</span>
+              <span className="sk">{P.CHAPTER.label.replace('{n}', pad(k)).replace('{N}', N)}</span>
               <h3 className="sh3">{dec(c[0])}</h3>
               <p>{dec(c[1])}</p>
               <div className="chips">{c[2].map((x, j) => <span key={j}>{dec(x)}</span>)}</div>
@@ -126,7 +126,7 @@ export default function Story() {
           <button className="gnv nx" type="button" aria-label={ta('Next chapter')} onClick={() => go(i + 1, true)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
           <div className="pr">
             {CH.map((ch, k) => (
-              <button key={k} type="button" className={k === i ? 'on' : undefined} aria-label={(te ? 'అధ్యాయం ' : 'Chapter ') + (k + 1)} aria-current={k === i ? 'step' : undefined} onClick={() => go(k, true)}></button>
+              <button key={k} type="button" className={k === i ? 'on' : undefined} aria-label={P.CHAPTER.aria.replace('{k}', k + 1)} aria-current={k === i ? 'step' : undefined} onClick={() => go(k, true)}></button>
             ))}
           </div>
           <div className="sbar"><i ref={bar}></i></div>

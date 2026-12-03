@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SSR Rice Mill — From Paddy to Plate</title>
-<script>try{if(localStorage.getItem("ssr-lang")==="te")document.documentElement.lang="te"}catch(e){}</script>
+<title>SSR Rice Mill | Premium Rice, Pure Quality</title>
+<script>try{var l=localStorage.getItem("ssr-lang");if(l==="te"||l==="hi"||l==="kn")document.documentElement.lang=l}catch(e){}</script>
 <meta name="description" content="Sri Sai Ramana Parboiled Modern Rice Mill, Huzur Nagar, Telangana — parboiled rice, wholesale and custom milling.">
 <meta name="theme-color" content="#1f3d2b">
 <link rel="icon" type="image/png" href="assets/logo/favicon.png">
@@ -45,7 +45,7 @@
     '<div class="ldr-glow"></div><div class="ldr-mist"></div><div class="ldr-shadow"></div><div class="ldr-cart"></div></div></div>'
   : '<div class="ldr-ground" aria-hidden="true"></div><div class="ldr-shadow" aria-hidden="true"></div><div class="ldr-cart" aria-hidden="true"><div class="ldr-farmer"></div></div>';
  var cart=l.querySelector(".ldr-cart"),sh=l.querySelector(".ldr-shadow"),
-  still=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches,t0=Date.now(),gone=false,MIN=3200,
+  still=false,t0=Date.now(),gone=false,MIN=3200,
   /* sprite: N frames in a COLS x ROWS grid; hooves/wheels touch the ground at FOOT x the frame height;
      one gait cycle (CYCLE seconds) covers DIST x frame height of ground */
   W=V==="white",

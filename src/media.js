@@ -1,5 +1,3 @@
-import { reducedMotion } from './util.js';
-
 /* Background videos, tuned for phones (most visitors).
    - Phones get light cuts: NN-m.mp4 (480p) and hero-m.mp4 (portrait), desktops the 720p files.
    - Data Saver / 2G: no video at all, the poster pictures stay.
@@ -34,7 +32,7 @@ function start(v) {
 /* ask a video to play (true) or pause (false); safe to call repeatedly */
 export function want(v, on) {
   if (!v) return;
-  if (on && VIDEO_OK && !reducedMotion()) {
+  if (on && VIDEO_OK) {   // plays with Reduce Motion on too: calm, muted footage is the heart of the site
     v.dataset.want = '1';
     if (v.paused || v.ended) start(v);
   } else {

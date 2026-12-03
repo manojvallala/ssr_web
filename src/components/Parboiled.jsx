@@ -29,7 +29,7 @@ export default function Parboiled() {
             <p>{tr('Parboiling is at the heart of our mill. Before it is milled, the paddy — still in its husk — is soaked, steamed and dried. Goodness from the husk moves into the grain and the grain sets firm, so it reaches your kitchen whole.')}</p>
           </div>
           <figure className="pbi">
-            <img src="assets/pics/web/mill-drying-yard.jpg" width="1200" height="800" alt={ta('Parboiled paddy spread out to dry in the mill yard')} loading="lazy" decoding="async" />
+            <img src="assets/pics/web/ssr-dryer-towers.jpg" width="1200" height="1600" style={{ objectPosition: '50% 38%' }} alt={ta('Our paddy dryer and elevator towers')} loading="lazy" decoding="async" />
           </figure>
         </div>
         <ol className="pbsteps rvl">

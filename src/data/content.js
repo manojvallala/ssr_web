@@ -169,7 +169,7 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Parboiled the time-honoured way, just as Telangana kitchens have always known it.":"తెలంగాణ వంటిళ్లకు ఎప్పటినుంచో తెలిసిన పాత పద్ధతిలోనే ఉప్పుడు పట్టినది.",
   "Kolam, HMT and Sona Masuri — the grains families come back to, year after year.":"కొలం, HMT, సోనా మసూరి — ఏళ్ల తరబడి కుటుంబాలు మళ్లీ మళ్లీ ఎంచుకునే బియ్యం.",
   "Premium Quality · Tasty, Traditional, Classic":"ప్రీమియం నాణ్యత · రుచికరం, సంప్రదాయం, క్లాసిక్",
-  "Premium “Sizzer” Quality":"ప్రీమియం “సైజర్” నాణ్యత",
+  "Premium “SIZER” Quality":"ప్రీమియం “సైజర్” నాణ్యత",
   "Premium Quality · Pink pack":"ప్రీమియం నాణ్యత · పింక్ ప్యాక్",
   "Premium Quality":"ప్రీమియం నాణ్యత",
   "JSR Sizer Lachkari Kolam Rice · Premium Quality":"JSR Sizer Lachkari Kolam Rice · ప్రీమియం నాణ్యత",
@@ -204,8 +204,13 @@ export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ �
   "Next picture":"తర్వాతి చిత్రం",
   "Varieties we make":"మేము తయారుచేసే రకాలు",
   "Sri Sai Ramana Parboiled Modern Rice Mill (SSR) - home":"శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్ (SSR) - హోమ్",
+  "Follow us":"మమ్మల్ని ఫాలో అవ్వండి","Choose language":"భాష ఎంచుకోండి","4+ Varieties":"4+ రకాలు","Premium rice range":"ప్రీమియం బియ్యం శ్రేణి","7+ States":"7+ రాష్ట్రాలు","Market presence":"మార్కెట్‌లో మా ఉనికి","Our founder":"మా వ్యవస్థాపకులు","Mr. Kukkadapu Anil":"శ్రీ కుక్కడపు అనిల్","Founder & Managing Director":"వ్యవస్థాపకులు & మేనేజింగ్ డైరెక్టర్","years in rice milling":"ఏళ్లుగా రైస్ మిల్లింగ్ రంగంలో","With 28 years of extensive experience in the rice milling industry, Mr. Kukkadapu Anil is the driving force behind Sri Sai Ramana Parboiled Modern Rice Mill (SSR). His journey reflects dedication, entrepreneurial vision and a deep understanding of the rice industry.":"రైస్ మిల్లింగ్ రంగంలో 28 ఏళ్ల విస్తృత అనుభవం ఉన్న శ్రీ కుక్కడపు అనిల్ గారు శ్రీ సాయి రమణ పార్‌బాయిల్డ్ మోడర్న్ రైస్ మిల్ (SSR) వెనుక ఉన్న చోదక శక్తి. అంకితభావం, వ్యాపార దూరదృష్టి, బియ్యం రంగంపై లోతైన అవగాహన ఆయన ప్రయాణంలో కనిపిస్తాయి.","As an experienced businessman and visionary entrepreneur, he has built his professional journey around quality, integrity and continuous growth. His commitment to maintaining high standards in rice processing, strengthening relationships with farmers and earning the trust of customers has shaped the foundation of the business.":"అనుభవజ్ఞుడైన వ్యాపారవేత్తగా, దూరదృష్టి గల పారిశ్రామికవేత్తగా ఆయన నాణ్యత, నిజాయితీ, నిరంతర ఎదుగుదల పునాదులపై తన ప్రయాణాన్ని నిర్మించుకున్నారు. బియ్యం ప్రాసెసింగ్‌లో ఉన్నత ప్రమాణాలు పాటించడం, రైతులతో బంధాన్ని బలపరచడం, వినియోగదారుల నమ్మకాన్ని గెలుచుకోవడం — ఇవే ఈ వ్యాపారానికి పునాది వేశాయి.","With humble leadership and a forward-thinking approach, Mr. Anil continues to guide the organisation towards excellence and progress. His vision is to uphold the values of trust, deliver consistent quality and build a lasting legacy in the rice milling industry.":"నిరాడంబర నాయకత్వం, ముందుచూపుతో అనిల్ గారు సంస్థను శ్రేష్ఠత, ప్రగతి వైపు నడిపిస్తున్నారు. నమ్మకమనే విలువను నిలబెట్టడం, ఎప్పుడూ ఒకే నాణ్యతను అందించడం, రైస్ మిల్లింగ్ రంగంలో శాశ్వత వారసత్వాన్ని నిర్మించడమే ఆయన లక్ష్యం.","Mr. Kukkadapu Anil, Founder & Managing Director of SSR Rice Mill":"శ్రీ కుక్కడపు అనిల్, SSR రైస్ మిల్ వ్యవస్థాపకులు & మేనేజింగ్ డైరెక్టర్","SSR Rice Mill on Instagram (opens in a new tab)":"ఇన్‌స్టాగ్రామ్‌లో SSR రైస్ మిల్ (కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)","SSR Rice Mill on Facebook (opens in a new tab)":"ఫేస్‌బుక్‌లో SSR రైస్ మిల్ (కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)",
   "Chat with us on WhatsApp (opens in a new tab)":"వాట్సాప్‌లో మాతో చాట్ చేయండి (కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)",
   "Contact us on WhatsApp (opens in a new tab)":"వాట్సాప్‌లో సంప్రదించండి (కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)",
+  "The SSR rice mill building in Huzur Nagar":"హుజూర్‌నగర్‌లోని SSR రైస్ మిల్ భవనం",
+  "Inside our mill: the milling hall and its machinery floors":"మా మిల్లు లోపల: మిల్లింగ్ హాల్, యంత్రాల అంతస్తులు",
+  "Our paddy dryer and elevator towers":"మా వడ్ల డ్రయర్, ఎలివేటర్ టవర్లు",
+  "Rice milling machines on our mill floor":"మా మిల్లులోని బియ్యం మిల్లింగ్ యంత్రాలు",
   "Workers raking paddy to dry in the yard of a rice mill":"రైస్ మిల్లు యార్డులో వడ్లను ఆరబెడుతున్న కార్మికులు",
   "Farmers beside a heap of paddy and stacked sacks":"వడ్ల కుప్ప, బస్తాల పక్కన రైతులు",
   "Grain silos and an elevator tower on a mill building":"మిల్లు భవనంపై ధాన్యం గోతులు, ఎలివేటర్ టవర్",
@@ -229,4 +234,4 @@ export const WA_TE = {"Hello SSR Rice Mill, I would like to know about your rice
   "Hello SSR Rice Mill, I found your website and have an enquiry. Please get in touch with me.":"నమస్తే SSR రైస్ మిల్, మీ వెబ్‌సైట్ చూశాను, ఒక విషయం అడగాలి. దయచేసి నన్ను సంప్రదించండి."};
 
 /* Browser tab title in Telugu (English comes from index.html) */
-export const TITLE_TE = "SSR రైస్ మిల్ — వరి పొలం నుండి కంచం వరకు";
+export const TITLE_TE = "SSR రైస్ మిల్ | ప్రీమియం బియ్యం, స్వచ్ఛమైన నాణ్యత";

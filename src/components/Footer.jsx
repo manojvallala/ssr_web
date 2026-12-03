@@ -3,6 +3,7 @@ import { useLang } from '../i18n.jsx';
 import { Icon } from './Icons.jsx';
 import { MailLink } from './Visit.jsx';
 import { FSSAI_LIC, FssaiMark, VegMark } from './Certs.jsx';
+import Social from './Social.jsx';
 
 const WA_FOOT = 'https://wa.me/919963083339?text=Hello%20SSR%20Rice%20Mill%2C%20I%20found%20your%20website%20and%20have%20an%20enquiry.%20Please%20get%20in%20touch%20with%20me.';
 
@@ -23,6 +24,7 @@ export default function Footer() {
             <a className="wa" href={wa(WA_FOOT)} target="_blank" rel="noopener" aria-label={ta('Chat with us on WhatsApp (opens in a new tab)')}><Icon name="whatsapp" />{tr(' Chat on WhatsApp')}</a>
           </p>
           <p className="fcert"><span><FssaiMark />{tr('Lic. No.')} {FSSAI_LIC}</span><span><VegMark />{tr('100% vegetarian')}</span></p>
+          <Social className="soc-foot" />
         </div>
         <div>
           <h4>{tr('Quick links')}</h4>
@@ -31,7 +33,7 @@ export default function Footer() {
         </div>
         <div>
           <h4>{tr('Explore')}</h4>
-          <a href="#story-intro">{tr('Our story')}</a><a href="#faq">{tr('FAQ')}</a><a target="_blank" rel="noopener" href={MAPS_URL}>{tr('Directions')}</a>
+          <a href="#story-intro">{tr('Our story')}</a><a href="#founder">{tr('Our founder')}</a><a href="#faq">{tr('FAQ')}</a><a target="_blank" rel="noopener" href={MAPS_URL}>{tr('Directions')}</a>
         </div>
       </div>
       <div className="fb">{tr('© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved. Crafted with ')}<Icon name="heart" style={{ color: '#e3b04b', fill: 'currentColor', width: '1em', height: '1em' }} />{tr(' in Huzur Nagar, Telangana')}</div>

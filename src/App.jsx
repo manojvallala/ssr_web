@@ -9,6 +9,7 @@ import StoryIntro from './components/StoryIntro.jsx';
 import Story from './components/Story.jsx';
 import Tagline from './components/Tagline.jsx';
 import About from './components/About.jsx';
+import Founder from './components/Founder.jsx';
 import RiceFinder from './components/RiceFinder.jsx';
 import Varieties from './components/Varieties.jsx';
 import Gallery from './components/Gallery.jsx';
@@ -36,6 +37,7 @@ function Page() {
         <Story />
         <Tagline />
         <About />
+        <Founder />
         <RiceFinder />
         <Varieties />
         <Gallery />

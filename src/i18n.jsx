@@ -1,52 +1,52 @@
 import { createContext, useCallback, useContext, useLayoutEffect, useMemo, useState } from 'react';
-import { TE, TITLE_TE, WA_TE } from './data/content.js';
+import { loadPack, PACKS } from './data/langs.js';
 
-/* English / తెలుగు. The saved choice is applied to <html lang> by a tiny script in index.html before anything
-   paints; React picks it up from there. Every text written in the page goes through tr(), which swaps it for its
-   Telugu version from the TE table (keeping the text's surrounding spaces), exactly like the original page did. */
+/* English / తెలుగు / हिंदी / ಕನ್ನಡ. The saved choice is applied to <html lang> by a tiny script in index.html before
+   anything paints (main.jsx waits for a Hindi or Kannada pack before the first render); React picks it up from there.
+   Every text written in the page goes through tr(), which swaps it for the chosen language's version from that
+   pack's T table (keeping the text's surrounding spaces). Lists (FAQ, story, finder ...) come from the pack, P. */
 
 const TITLE_EN = document.title;
 const norm = (s) => s.replace(/\s+/g, ' ').trim();
-const has = (k) => Object.prototype.hasOwnProperty.call(TE, k);
+const own = (o, k) => o && Object.prototype.hasOwnProperty.call(o, k);
 
 const LangContext = createContext(null);
 
 export function LangProvider({ children }) {
-  const [lang, setLang] = useState(() => (document.documentElement.lang === 'te' ? 'te' : 'en'));
+  const [lang, setLang] = useState(() => (PACKS[document.documentElement.lang] ? document.documentElement.lang : 'en'));
 
-  // apply before paint so Telugu text never shows with English typography (html[lang=te] rules)
+  // apply before paint so translated text never shows with English typography (html[lang=..] rules)
   useLayoutEffect(() => {
     document.documentElement.lang = lang;
-    document.title = lang === 'te' ? TITLE_TE : TITLE_EN;
+    document.title = PACKS[lang].title || TITLE_EN;
   }, [lang]);
 
-  const toggle = useCallback(() => {
-    const next = document.documentElement.lang === 'te' ? 'en' : 'te';
-    try { localStorage.setItem('ssr-lang', next); } catch (e) { /* storage blocked: still switch */ }
-    setLang(next);
+  const choose = useCallback((code) => {
+    try { localStorage.setItem('ssr-lang', code); } catch (e) { /* storage blocked: still switch */ }
+    return loadPack(code).then(() => setLang(code), () => { /* offline: stay on the current language */ });
   }, []);
 
   const value = useMemo(() => {
-    const te = lang === 'te';
-    /** text swap: same text in English; Telugu from the table, keeping leading/trailing spaces */
+    const P = PACKS[lang], T = P.T;
+    /** text swap: same text in English; otherwise from the pack, keeping leading/trailing spaces */
     const tr = (s) => {
-      if (!te) return s;
+      if (!T) return s;
       const k = norm(s);
-      if (!k || !has(k)) return s;
-      return s.match(/^\s*/)[0] + TE[k] + s.match(/\s*$/)[0];
+      if (!k || !own(T, k)) return s;
+      return s.match(/^\s*/)[0] + T[k] + s.match(/\s*$/)[0];
     };
     /** attribute swap (alt / aria-label): whole value */
-    const ta = (s) => (te && TE[norm(s)] !== undefined ? TE[norm(s)] : s);
-    /** WhatsApp link: Telugu message when available (built the same way as the original, via URL params) */
+    const ta = (s) => (T && own(T, norm(s)) ? T[norm(s)] : s);
+    /** WhatsApp link: message in the chosen language when available */
     const wa = (href) => {
-      if (!te) return href;
+      if (!P.WA) return href;
       const u = new URL(href);
       const msg = u.searchParams.get('text');
-      if (msg && WA_TE[msg]) u.searchParams.set('text', WA_TE[msg]);
+      if (msg && own(P.WA, msg)) u.searchParams.set('text', P.WA[msg]);
       return u.toString();
     };
-    return { lang, te, toggle, tr, ta, wa };
-  }, [lang, toggle]);
+    return { lang, P, choose, tr, ta, wa };
+  }, [lang, choose]);
 
   return <LangContext.Provider value={value}>{children}</LangContext.Provider>;
 }

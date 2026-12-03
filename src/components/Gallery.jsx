@@ -2,15 +2,13 @@ import { useEffect, useRef } from 'react';
 import { GALLERY_SECONDS } from '../data/config.js';
 import { useLang } from '../i18n.jsx';
 
-/* mill photos: free-licence stock stand-ins (see /assets/CREDITS.txt); replace with photos of the real mill.
-   pan: tall pictures pan top -> bottom instead of zooming, so nothing is left out */
+/* our own mill first, then the SSR brand pictures.
+   pan: tall pictures pan top -> bottom ('x': wide ones pan left -> right) instead of zooming, so nothing is left out */
 const PICS = [
-  ['mill-drying-yard.jpg', 'Workers raking paddy to dry in the yard of a rice mill'],
-  ['mill-paddy-sacks.jpg', 'Farmers beside a heap of paddy and stacked sacks'],
-  ['mill-silos-elevator.jpg', 'Grain silos and an elevator tower on a mill building'],
-  ['mill-grain-facility.jpg', 'Grain silos and elevator tower under a blue sky'],
-  ['mill-machinery-hall.jpg', 'Inside a large mill hall with machinery'],
-  ['mill-workers-baskets.jpg', 'Workers carrying baskets inside a mill'],
+  ['ssr-mill-building.jpg', 'The SSR rice mill building in Huzur Nagar', 'x'],
+  ['ssr-mill-hall.jpg', 'Inside our mill: the milling hall and its machinery floors'],
+  ['ssr-dryer-towers.jpg', 'Our paddy dryer and elevator towers', true],
+  ['ssr-milling-machines.jpg', 'Rice milling machines on our mill floor'],
   ['brand-farmer.jpg', 'Rooted in hard work, delivered with quality: a farmer with fresh paddy and the SSR rice range', true],
   ['brand-family-of-packs.jpg', 'Cultivating generations of taste: the full SSR rice range'],
   ['brand-natures-finest.jpg', "Nature's finest, perfected for you"],
@@ -85,7 +83,7 @@ export default function Gallery() {
             {PICS.map(([file, alt, pan], i) => (
               <figure key={file} className={i === 0 ? 'gsl on' : 'gsl'}
                 style={{ '--ox': ORG[i % ORG.length][0], '--oy': ORG[i % ORG.length][1], '--gd': DUR / 1000 + 2 + 's', '--gp': DUR / 1000 + 's' }}>
-                <img className={pan ? 'pan' : undefined} data-src={`assets/pics/web/${file}`} alt={ta(alt)} decoding="async" />
+                <img className={pan === 'x' ? 'pan panx' : pan ? 'pan' : undefined} data-src={`assets/pics/web/${file}`} alt={ta(alt)} decoding="async" />
               </figure>
             ))}
             <button className="gnv pv" type="button" aria-label={ta('Previous picture')} onClick={() => api.current.prev()}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>

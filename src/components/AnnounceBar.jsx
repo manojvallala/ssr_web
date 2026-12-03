@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
-import { ANNOUNCE, ANNOUNCE_TE } from '../data/content.js';
 import { useLang } from '../i18n.jsx';
 import { dec } from '../util.js';
+import Social from './Social.jsx';
 
 /* one item: plain text, or text with <a href="...">...</a> links inside (e.g. tap-to-call, one per phone number) */
 function Item({ html }) {
@@ -10,13 +10,14 @@ function Item({ html }) {
 }
 
 export default function AnnounceBar() {
-  const { te } = useLang();
-  const items = te ? ANNOUNCE_TE : ANNOUNCE;
+  const { P } = useLang();
+  const items = P.ANNOUNCE;
   return (
     <div className="ann" id="ann">
       {items.map((it, i) => (
         <Fragment key={i}>{i > 0 && <span>|</span>}<Item html={it} /></Fragment>
       ))}
+      <Social className="soc-ann" />
     </div>
   );
 }

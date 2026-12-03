@@ -5,8 +5,8 @@ import Certs from './Certs.jsx';
 const VARIETIES = ['JSR Kolam Steam Rice', 'JSR Kolam Old Raw Rice', 'HMT Steam', 'Jeera Rice', 'BPT Sona Masuri Steam Rice'];
 const SSR_PACKS = [
   ['pack-hmt-red.webp', 'SSR HMT Rice pack', 'HMT Rice', 'Premium Quality · Tasty, Traditional, Classic'],
-  ['pack-black.webp', 'SSR JSR Lachkari Wada Kolam Rice black pack', 'Lachkari Wada Kolam Rice', 'Premium “Sizzer” Quality'],
-  ['pack-pink.webp', 'SSR JSR Lachkari Wada Kolam Rice pink pack', 'Lachkari Wada Kolam Rice', 'Premium Quality · Pink pack'],
+  ['pack-black.webp', 'SSR JSR Lachkari Wada Kolam Rice black pack', 'JSR Lachkari Wada Kolam Rice', 'Premium “SIZER” Quality'],
+  ['pack-pink.webp', 'SSR JSR Lachkari Wada Kolam Rice pink pack', 'JSR Lachkari Wada Kolam Rice', 'Premium Quality · Pink pack'],
   ['pack-wada-kolam.webp', 'SSR Wada Kolam Rice pack', 'Wada Kolam Rice', 'Tasty · Traditional · Classic'],
 ];
 const SIZES = ['26 kg', '30 kg'];   // every pack comes in both sizes

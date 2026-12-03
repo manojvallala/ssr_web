@@ -2,7 +2,6 @@
 const ENT = { '&mdash;': '—', '&amp;': '&', '&middot;': '·', '&rsquo;': '’', '&hellip;': '…', '&ldquo;': '“', '&rdquo;': '”', '&times;': '×', '&#8634;': '↺' };
 export const dec = (s) => s.replace(/&[#a-z0-9]+;/g, (m) => (m in ENT ? ENT[m] : m));
 
-export const reducedMotion = () => window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* phones and tablets: the number opens the dialler, email opens the phone's mail app */
 const ua = navigator.userAgent;

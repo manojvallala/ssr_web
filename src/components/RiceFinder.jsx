@@ -1,19 +1,19 @@
 import { Fragment, useLayoutEffect, useRef, useState } from 'react';
-import { DISH, PICK, RICE, TEX, UI } from '../data/content.js';
+import { DISH, PICK, RICE, TEX } from '../data/content.js';
 import { WA_NUMBER } from '../data/config.js';
 import { useLang } from '../i18n.jsx';
-import { dec, reducedMotion } from '../util.js';
+import { dec } from '../util.js';
 import { Icon } from './Icons.jsx';
 
 /* Rice finder: two questions -> one recommended variety (texts and picks in data/content.js).
    Like the original, the whole box is drawn fresh on every choice (the result card's entrance animation replays),
    and focus goes back to the option that was clicked. */
 export default function RiceFinder() {
-  const { lang } = useLang();
+  const { lang, P } = useLang();
   const [dish, setDish] = useState(null), [tex, setTex] = useState(null);
   const [ver, setVer] = useState(0);
   const box = useRef(null), focusNext = useRef(null);
-  const u = UI[lang];
+  const u = P.UI;
 
   useLayoutEffect(() => {
     const sel = focusNext.current; focusNext.current = null;
@@ -29,25 +29,25 @@ export default function RiceFinder() {
   const see = (li) => {
     const el = document.querySelectorAll('#shop .vars li')[li];
     if (!el) return;
-    el.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'center' });
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     document.querySelectorAll('#shop .vars li.hl').forEach((x) => x.classList.remove('hl'));
     el.classList.add('hl'); setTimeout(() => el.classList.remove('hl'), 3200);
   };
 
   const opts = (list, q, on, off) => list.map((o) => (
     <button key={o[0]} type="button" className="fnd-o" data-q={q} data-v={o[0]} aria-pressed={on === o[0]} disabled={off} onClick={() => pick(q, o[0])}>
-      {dec(lang === 'te' ? o[2] : o[1])}
+      {dec((q === 'dish' ? P.DISH : P.TEX)[o[0]])}
     </button>
   ));
 
   let result;
   if (!dish || !tex) result = <p className="fnd-wait">{dec(u.wait)}</p>;
   else {
-    const r = RICE[PICK[dish + '-' + tex] || PICK[dish]];
+    const id = PICK[dish + '-' + tex] || PICK[dish], r = RICE[id];
     const wa = `https://wa.me/${WA_NUMBER}?text=` + encodeURIComponent(u.msg(r.name));
     result = (
       <div className="fnd-card">
-        <div><span className="fnd-k">{dec(u.rec)}</span><h3>{r.name}</h3><p>{dec(r[lang])}</p></div>
+        <div><span className="fnd-k">{dec(u.rec)}</span><h3>{r.name}</h3><p>{dec(P.RICE[id])}</p></div>
         <div className="fnd-act">
           <a className="fnd-wa" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" />{' ' + dec(u.wa)}</a>
           <button type="button" className="fnd-see" data-li={r.li} onClick={() => see(r.li)}>{dec(u.see) + ' '}<Icon name="arrow-right" /></button>

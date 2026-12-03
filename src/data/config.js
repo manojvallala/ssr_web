@@ -13,5 +13,8 @@ export const PHONE2_TEXT = '8019832780';
 export const EMAIL = 'srisairamanapbmrm@gmail.com';
 export const WA_NUMBER = '919963083339';
 export const MAPS_URL = 'https://maps.app.goo.gl/t5rBpYjnioFWkWK38';
+/* social media (tracking bits after '?' removed from the shared links) */
+export const INSTAGRAM_URL = 'https://www.instagram.com/srisairamana_/';
+export const FACEBOOK_URL = 'https://www.facebook.com/share/1VtNDvgNjd/';
 export const MAP_EMBED = 'https://www.google.com/maps?q=16.9077953,79.8633345&z=15&output=embed';
 /* =================================== */
