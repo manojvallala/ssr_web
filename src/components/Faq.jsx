@@ -19,7 +19,7 @@ export default function Faq() {
   return (
     <section id="faq" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <div className="sh rvl"><h2>{tr('Frequently asked questions')}</h2></div>
+        <div className="sh rvl"><h2>{tr('Frequently asked questions')}</h2><p>{tr('Everything you need to know about our rice and deliveries.')}</p></div>
         {/* switching language redraws the list closed, like the original */}
         <div className="faq rvl" id="faqs">{list.map((f, i) => <Item key={lang + i} q={f[0]} a={f[1]} />)}</div>
       </div>

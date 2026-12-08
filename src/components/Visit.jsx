@@ -27,7 +27,7 @@ export default function Visit() {
           </p>
           <div><a className="btn" target="_blank" rel="noopener" href={MAPS_URL}>{tr('Get directions ')}<Icon name="arrow-up-right" /></a></div>
         </div>
-        <div className="mp"><iframe title={ta('Map to SSR Rice Mill')} loading="lazy" src={MAP_EMBED}></iframe></div>
+        <div className="mp"><iframe title="Map to SSR Rice Mill" loading="lazy" src={MAP_EMBED}></iframe></div>
       </div>
     </section>
   );

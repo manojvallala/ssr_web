@@ -100,16 +100,17 @@ export default function Story() {
 
   const list = P.CH;
   return (
-    <section className="sstory" id="story" ref={root} style={{ padding: 0 }} role="region" aria-roledescription="carousel" aria-label={ta('How a bag of SSR rice is made')}>
+    <section className="sstory" id="story" ref={root} style={{ padding: 0 }} role="region" aria-roledescription="carousel" aria-label={ta('From paddy field to your plate')}>
       <div className="stage">
         <div className="sl">
           {list.map((c, k) => (
             <div className={k === i ? 'st on' : 'st'} key={k} aria-hidden={k !== i}>
+              <div className="snum">{pad(k)}</div>
               <span className="sk">{P.CHAPTER.label.replace('{n}', pad(k)).replace('{N}', N)}</span>
               <h3 className="sh3">{dec(c[0])}</h3>
               <p>{dec(c[1])}</p>
               <div className="chips">{c[2].map((x, j) => <span key={j}>{dec(x)}</span>)}</div>
-              {k === N - 1 ? <a className="glass" href="#shop" tabIndex={k === i ? 0 : -1}>{tr('See our rice ')}<Icon name="arrow-right" /></a> : null}
+              {k === N - 1 ? <a className="glass" href="#shop" tabIndex={k === i ? 0 : -1}>{tr('Shop the rice ')}<Icon name="arrow-right" /></a> : null}
             </div>
           ))}
         </div>

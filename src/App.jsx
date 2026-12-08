@@ -29,6 +29,7 @@ function Page() {
   return (
     <>
       <IconSprite />
+      <div className="sprog" id="sprog" aria-hidden="true"></div>
       <AnnounceBar />
       <Header />
       <main id="top">

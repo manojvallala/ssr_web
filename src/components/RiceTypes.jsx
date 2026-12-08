@@ -59,7 +59,7 @@ export default function RiceTypes() {
     <div className="rty" id="steam-raw">
       <div className="rty-h rvl">
         <h3>{tr('Steam rice or raw rice?')}</h3>
-        <p>{tr('We make both. Here is how they differ.')}</p>
+        <p>{tr('We make both. Here is how they differ, so you can pick the right rice for your kitchen.')}</p>
       </div>
       <div className="rty-g">
         {TYPES.map((t) => (
