@@ -25,10 +25,10 @@ export default function Footer() {
     <footer>
       <div className="fg">
         <div>
-          <div className="flock"><img src="assets/logo/ssr-mark-light.png" width="410" height="215" alt={ta('Sri Sai Ramana Parboiled Modern Rice Mill (SSR)')} loading="lazy" /></div>
+          <div className="flock"><img src="assets/logo/ssr-mark-light.png" width="410" height="215" alt={ta('Sri Sai Ramana Modern Rice Mill (SSR)')} loading="lazy" /></div>
           <p className="ftag">{tr('Tasty · Traditional · Classic')}</p>
           <h4 style={{ display: 'none' }}>{tr('SSR Rice Mill')}</h4>
-          <p style={{ maxWidth: '380px' }}>{tr('Premium parboiled rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.')}</p>
+          <p style={{ maxWidth: '380px' }}>{tr('Premium rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.')}</p>
           <p className="fct">
             <a href={'tel:' + PHONE_TEL}><Icon name="phone" />{' ' + PHONE_TEXT}</a><br />
             <a href={'tel:' + PHONE2_TEL}><Icon name="phone" />{' ' + PHONE2_TEXT}</a><br />
@@ -48,7 +48,7 @@ export default function Footer() {
           <a href="#story-intro">{tr('Our story')}</a><a href="#founder">{tr('Our founder')}</a><a href="#faq">{tr('FAQ')}</a><a target="_blank" rel="noopener" href={MAPS_URL}>{tr('Directions')}</a>
         </div>
       </div>
-      <div className="fb">{tr('© 2026 Sri Sai Ramana Parboiled Modern Rice Mill. All rights reserved.')} <Credit /></div>
+      <div className="fb">{tr('© 2026 Sri Sai Ramana Modern Rice Mill. All rights reserved.')} <Credit /></div>
     </footer>
   );
 }

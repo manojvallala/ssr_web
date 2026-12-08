@@ -15,7 +15,7 @@ import Varieties from './components/Varieties.jsx';
 import Gallery from './components/Gallery.jsx';
 import Band from './components/Band.jsx';
 import OurPromise from './components/Promise.jsx';
-import Parboiled from './components/Parboiled.jsx';
+import Satake from './components/Satake.jsx';
 import Faq from './components/Faq.jsx';
 import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
@@ -46,7 +46,7 @@ function Page() {
         <Gallery />
         <Band />
         <OurPromise />
-        <Parboiled />
+        <Satake />
         <Faq />
         <Visit />
       </main>

@@ -6,11 +6,12 @@ import { SMALL, VIDEO_OK, unload, want } from '../media.js';
 import { Icon } from './Icons.jsx';
 import Video from './Video.jsx';
 
-/* The SSR story: eleven footage chapters that play by themselves, like the gallery.
+/* The SSR story: ten footage chapters that play by themselves, like the gallery.
    Each chapter shows for STEP ms (its clip loops meanwhile), then the next one fades in; after the last chapter it starts again.
    Previous/next arrows, the dots, swipe (phones) and the arrow keys move by hand; after that the chapter stays HOLD ms.
    Plays only while the section is on screen (and the hover pauses it on desktop). Nothing depends on scrolling.
-   Clip for chapter N = /assets/story/NN.mp4 (phones: NN-m.mp4), poster picture NN.jpg (texts in data/content.js). */
+   Each chapter's clip is /assets/story/NN.mp4 (phones: NN-m.mp4) with poster picture NN.jpg, NN from CLIPS (texts in data/content.js). */
+const CLIPS = ['01', '02', '03', '04', '05', '07', '08', '09', '10', '11'];   // one per chapter, in order
 const N = CH.length;
 const STEP = 8000, HOLD = 15000;
 const pad = (i) => String(i + 1).padStart(2, '0');
@@ -117,8 +118,8 @@ export default function Story() {
           <div id="scenes">
             {CH.map((ch, k) => (
               <div className={k === i ? 'sc2 on' : 'sc2'} key={k}
-                style={posters && (ring(k - i) <= 2 || ring(k - i) >= N - 1) ? { backgroundImage: `url(assets/story/${pad(k)}.jpg)` } : undefined}>
-                <Video ref={(el) => { vids.current[k] = el; }} loop preload="none" aria-label={label(list[k][0])} data-src={`assets/story/${pad(k)}${SMALL ? '-m' : ''}.mp4`} />
+                style={posters && (ring(k - i) <= 2 || ring(k - i) >= N - 1) ? { backgroundImage: `url(assets/story/${CLIPS[k]}.jpg)` } : undefined}>
+                <Video ref={(el) => { vids.current[k] = el; }} loop preload="none" aria-label={label(list[k][0])} data-src={`assets/story/${CLIPS[k]}${SMALL ? '-m' : ''}.mp4`} />
               </div>
             ))}
           </div>

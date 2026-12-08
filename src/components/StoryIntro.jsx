@@ -7,7 +7,7 @@ export default function StoryIntro() {
       <div className="wrap sh" style={{ margin: 0 }}>
         <span className="tag" style={{ fontSize: '12px', letterSpacing: '.3em', textTransform: 'uppercase', color: 'var(--gold2)' }}>{tr('Our story')}</span>
         <h2 style={{ marginTop: '12px' }}>{tr('From paddy field to your plate')}</h2>
-        <p>{tr('Follow every grain through eleven stages — the way SSR grows, gathers, parboils, mills and delivers rice.')}</p>
+        <p>{tr('Follow every grain through ten stages — the way SSR grows, gathers, mills and delivers rice.')}</p>
       </div>
     </section>
   );

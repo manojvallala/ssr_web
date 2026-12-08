@@ -7,11 +7,12 @@ story/02.mp4  https://www.pexels.com/video/rice-ready-to-be-harvested-1557401/
 story/03.mp4  https://www.pexels.com/video/farmers-harvesting-using-their-hands-8732183/
 story/04.mp4  https://www.pexels.com/video/a-man-carrying-a-bundle-of-rice-in-a-field-20019271/
 story/05.mp4  https://www.pexels.com/video/people-holding-the-rice-on-a-platter-3696021/
-story/06.mp4  https://www.pexels.com/video/boiling-water-4538892/
 story/07.mp4  https://www.pexels.com/video/traditional-grain-milling-in-action-29853437/
 story/08.mp4  https://www.pexels.com/video/pouring-rice-grains-4100312/
 story/09.mp4  https://www.pexels.com/video/close-up-view-of-falling-rice-grains-on-a-basket-6365257/
 story/10.mp4  https://www.pexels.com/video/bowl-filled-with-rice-1841002/
+rice/steam.mp4  https://www.pexels.com/video/cooking-rice-casserole-in-an-iron-pot-3209243/   (steam rice card; seconds 2.6-10.4, looped)
+rice/raw.mp4    https://www.pexels.com/video/sorting-rice-by-hand-in-traditional-setting-37851830/   (raw rice card; seconds 1.0-8.8, looped)
 
 Loading screen (Pexels, free to use - https://www.pexels.com/license/):
 loader/walk-720.mp4, loader/walk-540.mp4, loader/walk-poster.jpg   https://www.pexels.com/video/man-carrying-a-bag-while-walking-4684807/

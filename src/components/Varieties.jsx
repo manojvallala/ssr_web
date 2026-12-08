@@ -3,6 +3,7 @@ import { useLang } from '../i18n.jsx';
 import { Icon } from './Icons.jsx';
 import Certs from './Certs.jsx';
 import Enquiry from './Enquiry.jsx';
+import RiceTypes from './RiceTypes.jsx';
 
 const VARIETIES = ['JSR Kolam Steam Rice', 'JSR Kolam Old Raw Rice', 'HMT Steam', 'Jeera Rice', 'BPT Sona Masuri Steam Rice'];
 /* [picture, picture text, name, line under it, the rice as named on the bag (used in enquiry messages)] */
@@ -53,7 +54,7 @@ export default function Varieties() {
   return (
     <section id="shop" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <div className="sh rvl"><span className="abrand">{tr('Our two brands · SSR & A+')}</span><h2>{tr('Our rice varieties')}</h2><p>{tr('Parboiled, milled and packed at our own mill in Huzur Nagar — under two brands.')}</p></div>
+        <div className="sh rvl"><span className="abrand">{tr('Our two brands · SSR & A+')}</span><h2>{tr('Our rice varieties')}</h2><p>{tr('Cleaned, milled and packed at our own mill in Huzur Nagar — under two brands.')}</p></div>
         <ol className="vars rvl" aria-label={ta('Varieties we make')}>
           {VARIETIES.map((v) => <li key={v}>{tr(v)}</li>)}
         </ol>
@@ -68,6 +69,7 @@ export default function Varieties() {
           </div>
         </div>
         <p className="packnote rvl">{tr('Every variety comes in 26 kg and 30 kg packs. Ask at the mill for the full range. ')}<a href="#visit">{tr('Contact us ')}<Icon name="arrow-right" /></a></p>
+        <RiceTypes />
         <Certs />
       </div>
       {req && <Enquiry req={req} open={open} onClose={close} sizes={SIZES} />}

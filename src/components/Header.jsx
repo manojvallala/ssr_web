@@ -112,7 +112,7 @@ export default function Header() {
     <>
       <header>
         <div className="hd">
-          <a className="logo" href="#top" aria-label={ta('Sri Sai Ramana Parboiled Modern Rice Mill (SSR) - home')}><img src="assets/logo/ssr-mark.png" width="410" height="215" alt="" /></a>
+          <a className="logo" href="#top" aria-label={ta('Sri Sai Ramana Modern Rice Mill (SSR) - home')}><img src="assets/logo/ssr-mark.png" width="410" height="215" alt="" /></a>
           <nav className="nv">{NAV.map(([h, l]) => <a key={h} href={h}>{tr(l)}</a>)}</nav>
           <div className="tools">
             <LangMenu />

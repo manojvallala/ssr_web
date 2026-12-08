@@ -22,7 +22,7 @@ export function useScrollUI() {
     const bar = document.getElementById('sprog');
     const hero = document.getElementById('hero');
     const small = window.matchMedia('(max-width: 980px)');
-    /* each menu link and the sections it stands for (sections without a link, like the parboiling one, mark none) */
+    /* each menu link and the sections it stands for (sections without a link, like the Satake one, mark none) */
     const NAV = { '#shop': ['#finder', '#shop'], '#gallery': ['#gallery'], '#story-intro': ['#story-intro', '#story', '#tagline'], '#about': ['#about', '#founder'], '#faq': ['#faq'], '#visit': ['#visit'] };
     const targets = Object.entries(NAV).flatMap(([h, ids]) => ids.map((id) => [h, document.querySelector(id)])).filter((x) => x[1]);
     const endsOn = new Set();

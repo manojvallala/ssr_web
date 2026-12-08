@@ -1,11 +1,11 @@
 import { useLang } from '../i18n.jsx';
 
 /* The company tagline, printed on every SSR bag: Tasty • Traditional • Classic.
-   Three giant words filled with real parboiled grain (the drying-yard photo shows through the letters, drifting slowly),
+   Three giant words filled with real grain (the drying-yard photo shows through the letters, drifting slowly),
    stepped like a staircase, each with one line on what it means. */
 const WORDS = [
   ['Tasty', 'Soft, separate grains that carry the full flavour of good paddy.'],
-  ['Traditional', 'Parboiled the time-honoured way, just as Telangana kitchens have always known it.'],
+  ['Traditional', 'Milled the time-honoured way, just as Telangana kitchens have always known it.'],
   ['Classic', 'Kolam, HMT and Sona Masuri — the grains families come back to, year after year.'],
 ];
 

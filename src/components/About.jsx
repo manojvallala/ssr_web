@@ -32,13 +32,13 @@ export default function About() {
       <div className="wrap story">
         <div className="rvl">
           <h2>{tr('Delivering freshness from our mill to your table')}</h2>
-          <p>{tr('From the paddy fields of Telangana to homes across the region — every bag is parboiled, milled and sorted with care at Sri Sai Ramana Parboiled Modern Rice Mill, and delivered with love.')}</p>
+          <p>{tr('From the paddy fields of Telangana to homes across the region — every bag is cleaned, milled and sorted with care at Sri Sai Ramana Modern Rice Mill, and delivered with love.')}</p>
           <p>{tr('With ')}<b>{tr('28 years of experience in the rice field')}</b>{tr(', our two brands, ')}<b>SSR</b>{tr(' and ')}<b>A+</b>{tr(', bring you tasty, traditional, classic rice.')}</p>
           <a className="btn o" href="#visit">{tr('Visit the mill')}</a>
         </div>
         <div className="sq rvl" ref={sq}>
           {hasVideo && <Video ref={vid} loop preload="none" aria-hidden="true" data-src={vsrc('assets/story/07')} />}
-          <div>{tr('Soaked.')}<br />{tr('Steamed.')}<br />{tr('Milled.')}<small>{tr('The parboiled way')}</small></div>
+          <div>{tr('Cleaned.')}<br />{tr('Milled.')}<br />{tr('Sorted.')}<small>{tr('Tasty · Traditional · Classic')}</small></div>
         </div>
       </div>
     </section>

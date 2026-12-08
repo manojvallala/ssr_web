@@ -1,7 +1,7 @@
 import { useLang } from '../i18n.jsx';
 
 const ITEMS = [
-  ['01', 'Honest grain', 'Clean, whole kernels with nothing added — just paddy, steam and careful milling.'],
+  ['01', 'Honest grain', 'Clean, whole kernels with nothing added — just good paddy and careful milling.'],
   ['02', 'Modern & hygienic', 'Machine-assisted cleaning, sorting and packing keep every batch consistent.'],
   ['03', 'Rooted locally', 'We work with farmers and families from Miryalaguda, Kodad and the surrounding villages.'],
 ];

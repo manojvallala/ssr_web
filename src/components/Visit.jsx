@@ -18,7 +18,7 @@ export default function Visit() {
       <div className="wrap visit rvl">
         <div className="vc">
           <h2>{tr('Visit the mill')}</h2>
-          <address>{tr('Sri Sai Ramana Parboiled Modern Rice Mill')}<br />{tr('Miryalaguda – Kodad Rd,')}<br />{tr('Opposite HP Petrol Bunk,')}<br />{tr('Huzur Nagar, Telangana 508204')}</address>
+          <address>{tr('Sri Sai Ramana Modern Rice Mill')}<br />{tr('Miryalaguda – Kodad Rd,')}<br />{tr('Opposite HP Petrol Bunk,')}<br />{tr('Huzur Nagar, Telangana 508204')}</address>
           <p className="ct">
             <a href={'tel:' + PHONE_TEL}><Icon name="phone" />{' ' + PHONE_TEXT}</a>
             <a href={'tel:' + PHONE2_TEL}><Icon name="phone" />{' ' + PHONE2_TEXT}</a>
