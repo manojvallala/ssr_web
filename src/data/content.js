@@ -8,57 +8,53 @@ export const ANNOUNCE_TE = ["బియ్యం రంగంలో 28 ఏళ్�
 
 /* Frequently asked questions: [question, answer] */
 export const FAQS = [
- ["Steam rice or raw rice — which should I choose?","Choose steam rice for separate, non-sticky grains that stay good after cooking — ideal for daily meals, hotels and functions. Choose raw rice for softer rice that cooks quicker — ideal for home meals, tiffin and sweets. We make both."],
- ["Do you supply wholesale?","Yes. We supply traders, shops and caterers in 26 kg and 30 kg packs. Visit the mill to discuss quantities."],
+ ["Should I buy steam rice or raw rice?","Steam rice cooks into separate, non-sticky grains and stays good after cooking, so it suits daily meals, hotels and functions. Raw rice is softer and cooks faster, so it suits home meals, tiffin and sweets. We make both."],
+ ["Do you supply wholesale?","Yes. We supply traders, shops and caterers in 26 kg and 30 kg bags. Call or WhatsApp us with the quantity you need, or visit the mill."],
  ["Which states do you supply?","We supply rice to Telangana, Andhra Pradesh, Maharashtra, Karnataka, Tamil Nadu, Madhya Pradesh and Goa."],
  ["Can you mill my own paddy?","Yes, we offer custom milling. Bring your paddy to the mill and we will process it and return clean, ready-to-cook rice."],
  ["Where is the mill?","On Miryalaguda–Kodad Road, opposite HP Petrol Bunk, Huzur Nagar, Telangana 508204."],
- ["How can I get in touch?","The easiest way is to visit the mill. Use the Directions button on this page to find us on Google Maps."]
+ ["How can I get in touch?","Call 9963083339 or 8019832780, message us on WhatsApp, or visit the mill. The Directions button opens the route in Google Maps."]
 ];
 
 export const FAQS_TE = [
- ["స్టీమ్ రైస్, రా రైస్ — ఏది ఎంచుకోవాలి?","విడివిడిగా, అంటుకోకుండా, వండిన తర్వాత కూడా బాగుండే అన్నం కావాలంటే స్టీమ్ రైస్ — రోజువారీ భోజనం, హోటళ్లు, శుభకార్యాలకు అనువైనది. మెత్తగా, త్వరగా ఉడికే అన్నం కావాలంటే రా రైస్ — ఇంటి భోజనం, టిఫిన్, తీపి వంటకాలకు అనువైనది. మేము రెండూ తయారు చేస్తాం."],
- ["మీరు హోల్‌సేల్‌గా సరఫరా చేస్తారా?","అవును. వ్యాపారులు, షాపులు, క్యాటరర్లకు 26 కేజీ, 30 కేజీ బస్తాల్లో సరఫరా చేస్తాం. పరిమాణాల గురించి మాట్లాడటానికి మిల్లుకు రండి."],
+ ["స్టీమ్ రైస్ కొనాలా, రా రైస్ కొనాలా?","స్టీమ్ రైస్ అన్నం విడివిడిగా, అంటుకోకుండా వస్తుంది, వండిన తర్వాత కూడా బాగుంటుంది. అందుకే రోజువారీ భోజనం, హోటళ్లు, శుభకార్యాలకు సరిపోతుంది. రా రైస్ మెత్తగా ఉంటుంది, త్వరగా ఉడుకుతుంది. ఇంటి భోజనం, టిఫిన్, తీపి వంటకాలకు సరిపోతుంది. మేము రెండూ తయారు చేస్తాం."],
+ ["మీరు హోల్‌సేల్‌గా సరఫరా చేస్తారా?","అవును. వ్యాపారులు, షాపులు, క్యాటరర్లకు 26 కేజీ, 30 కేజీ బస్తాల్లో సరఫరా చేస్తాం. ఎంత కావాలో కాల్ చేసి లేదా వాట్సాప్‌లో చెప్పండి, లేదా మిల్లుకు రండి."],
  ["మీరు ఏ రాష్ట్రాలకు సరఫరా చేస్తారు?","తెలంగాణ, ఆంధ్రప్రదేశ్, మహారాష్ట్ర, కర్ణాటక, తమిళనాడు, మధ్యప్రదేశ్, గోవా రాష్ట్రాలకు బియ్యం సరఫరా చేస్తాం."],
  ["నా సొంత వడ్లను మిల్లింగ్ చేస్తారా?","అవును, కస్టమ్ మిల్లింగ్ చేస్తాం. మీ వడ్లను మిల్లుకు తీసుకురండి — శుభ్రమైన, వండటానికి సిద్ధమైన బియ్యంగా చేసి ఇస్తాం."],
  ["మిల్లు ఎక్కడ ఉంది?","మిర్యాలగూడ–కోదాడ రోడ్డు, HP పెట్రోల్ బంక్ ఎదురుగా, హుజూర్‌నగర్, తెలంగాణ 508204."],
- ["మమ్మల్ని ఎలా సంప్రదించాలి?","మిల్లుకు నేరుగా రావడమే సులభం. గూగుల్ మ్యాప్స్‌లో మమ్మల్ని కనుగొనడానికి ఈ పేజీలోని దారి బటన్‌ను ఉపయోగించండి."]
+ ["మమ్మల్ని ఎలా సంప్రదించాలి?","9963083339 లేదా 8019832780 కి కాల్ చేయండి, వాట్సాప్‌లో మెసేజ్ చేయండి, లేదా మిల్లుకు రండి. దారి బటన్ నొక్కితే గూగుల్ మ్యాప్స్‌లో దారి తెరుచుకుంటుంది."]
 ];
 
 /* The SSR story: [title, text, [chips]] per chapter; each chapter's clip is listed in components/Story.jsx (CLIPS) */
-export const CH = [
-  ["The season begins","Before there is rice, there is rain. Across the Telangana countryside, farmers prepare their fields and plant paddy as the monsoon arrives.",["Monsoon planting","Local farms"]],
-  ["Fields turn gold","Over a few patient months the green seedlings grow tall and ripen to gold. We stay close to the farmers who grow our paddy.",["Grown by local farmers","Ripening paddy"]],
-  ["The harvest","When the stalks turn golden the paddy is cut, bundled and threshed &mdash; the busiest and happiest weeks of the farming year.",["Cut at the right time","Threshed &amp; bagged"]],
-  ["Procurement at the mill gate","Harvested paddy is carried in from the fields to our Huzur Nagar yard. Every lot is weighed fairly and checked for moisture and quality before it is accepted.",["Fair weighing","Moisture check","Quality graded"]],
-  ["Pre-cleaning","Dust, chaff, straw and stones are taken out so that only clean paddy moves on to the next stage.",["Sieving","Air blowing","Stone removal"]],
-  ["Drying, hulling &amp; milling","Once dried to the right moisture, the paddy passes through modern rollers that remove the husk and bran one careful pass at a time, keeping the grain whole.",["Even drying","Husk separated","Whole grains"]],
-  ["Polishing &amp; grading","Grain is polished to a clean finish and graded by size, so every bag holds grains of an even length.",["Polished finish","Size grading"]],
-  ["Colour sortex","Next the rice runs through our colour sortex. It checks the falling grains one by one and blows out any discoloured, chalky or broken grain with a quick puff of air, so only clean, even rice moves on to packing.",["Grain-by-grain check","Discoloured grains out","Clean, even rice"]],
-  ["Weighed, sealed, packed","Rice is weighed into 26 kg and 30 kg bags for families, shops and caterers, then sealed and stacked, ready to leave the mill.",["26 kg &amp; 30 kg bags","Hygienically sealed"]],
-  ["Home","From our mill to your kitchen &mdash; fluffy, fragrant, honest rice. That is the SSR story, grain by grain.",["Fresh from the mill","Delivered with care"]]
- ];
+export const CH = [["Planting", "When the monsoon arrives, farmers across Telangana prepare their fields and plant paddy.", ["Monsoon planting", "Local farms"]],
+  ["Growing", "Over a few months the seedlings grow tall and ripen. We buy our paddy from the local farmers who grow it.", ["Grown by local farmers", "Ripening paddy"]],
+  ["Harvest", "Once the stalks turn golden, the paddy is cut, bundled and threshed, then filled into bags.", ["Cut when ripe", "Threshed and bagged"]],
+  ["At the mill gate", "Farmers bring their paddy to our yard in Huzur Nagar. We weigh each lot and check its moisture and quality before we accept it.", ["Weighed", "Moisture tested", "Graded"]],
+  ["Cleaning", "Sieves and air blowers take out dust, chaff, straw and stones before the paddy goes any further.", ["Sieving", "Air blowing", "Stone removal"]],
+  ["Drying and milling", "The paddy is dried to the right moisture. Rollers then strip off the husk, and the bran comes off in stages so the grain stays whole.", ["Even drying", "Husk removed", "Whole grains"]],
+  ["Polishing and grading", "The rice is polished and graded by size, so the grains in a bag are all the same length.", ["Polished", "Size graded"]],
+  ["Colour sorting", "A colour sorter checks the falling grains one by one. Any discoloured, chalky or broken grain is blown out with a jet of air.", ["Grain-by-grain check", "Discoloured grains removed", "Even rice"]],
+  ["Packing", "The rice is weighed into 26 kg and 30 kg bags, sealed, and stacked in the godown until it leaves the mill.", ["26 kg and 30 kg bags", "Sealed at the mill"]],
+  ["To your kitchen", "From here the bags go to traders, shops and caterers in seven states, and to families who buy at the mill.", ["Wholesale", "Sold at the mill"]]];
 
-export const CH_TE = [
-  ["కాలం మొదలవుతుంది","బియ్యానికి ముందు వాన వస్తుంది. తెలంగాణ పల్లెల్లో రుతుపవనాలు రాగానే రైతులు పొలాలు సిద్ధం చేసి వరి నాట్లు వేస్తారు.",["వర్షాకాలపు నాట్లు","స్థానిక పొలాలు"]],
-  ["పొలాలు బంగారు రంగులోకి","కొన్ని నెలల ఓపికతో పచ్చని నారు ఎదిగి బంగారు రంగులో పండుతుంది. మా వడ్లు పండించే రైతులకు మేము ఎప్పుడూ దగ్గరగా ఉంటాం.",["స్థానిక రైతులు పండించినవి","పండుతున్న వరి"]],
-  ["కోతలు","కంకులు బంగారు రంగులోకి మారగానే వరిని కోసి, కట్టలు కట్టి, నూర్పిడి చేస్తారు &mdash; రైతు ఏడాదిలో అత్యంత హడావిడి, సంతోషకరమైన రోజులు.",["సరైన సమయంలో కోత","నూర్పిడి &amp; బస్తాల్లో"]],
-  ["మిల్లు గేటు వద్ద కొనుగోలు","కోసిన వడ్లు పొలాల నుండి హుజూర్‌నగర్‌లోని మా యార్డుకు వస్తాయి. ప్రతి లాట్‌ను న్యాయంగా తూకం వేసి, తేమ, నాణ్యత పరీక్షించాకే తీసుకుంటాం.",["న్యాయమైన తూకం","తేమ పరీక్ష","నాణ్యత గ్రేడింగ్"]],
-  ["ముందస్తు శుభ్రత","దుమ్ము, తాలు, గడ్డి, రాళ్లు తొలగిస్తాం &mdash; శుభ్రమైన వడ్లు మాత్రమే తర్వాతి దశకు వెళ్తాయి.",["జల్లెడ పట్టడం","గాలి ఊదడం","రాళ్ల తొలగింపు"]],
-  ["ఆరబెట్టడం, పొట్టు తీయడం &amp; మిల్లింగ్","సరైన తేమకు ఆరిన తర్వాత వడ్లు ఆధునిక రోలర్ల ద్వారా వెళ్తాయి &mdash; పొట్టు, తవుడు ఒక్కో దశలో జాగ్రత్తగా తొలగి, గింజ పూర్తిగా ఉంటుంది.",["సమంగా ఆరబెట్టడం","పొట్టు వేరు","పూర్తి గింజలు"]],
-  ["పాలిష్ &amp; గ్రేడింగ్","బియ్యాన్ని శుభ్రంగా పాలిష్ చేసి, సైజు ప్రకారం గ్రేడ్ చేస్తాం &mdash; అందుకే ప్రతి బస్తాలో ఒకే పొడవు గల గింజలు.",["మెరుగైన పాలిష్","సైజు గ్రేడింగ్"]],
-  ["కలర్ సార్టెక్స్","తర్వాత బియ్యం మా కలర్ సార్టెక్స్ గుండా వెళ్తుంది. పడుతున్న గింజలను ఒక్కొక్కటిగా పరిశీలించి, రంగు మారిన, సుద్ద, విరిగిన గింజలను చిన్న గాలి దెబ్బతో బయటకు నెట్టేస్తుంది &mdash; శుభ్రమైన, సమానమైన బియ్యం మాత్రమే ప్యాకింగ్‌కు వెళ్తుంది.",["గింజ గింజ పరిశీలన","రంగు మారిన గింజలు తొలగింపు","శుభ్రమైన, సమానమైన బియ్యం"]],
-  ["తూకం, సీల్, ప్యాకింగ్","కుటుంబాలు, షాపులు, క్యాటరర్ల కోసం బియ్యాన్ని తూకం వేసి 26 కేజీ, 30 కేజీ బస్తాల్లో నింపి, సీల్ చేసి, మిల్లు నుండి బయలుదేరడానికి సిద్ధం చేస్తాం.",["26 కేజీ &amp; 30 కేజీ బస్తాలు","పరిశుభ్రంగా సీల్"]],
-  ["ఇంటికి","మా మిల్లు నుండి మీ వంటింటికి &mdash; మెత్తని, సువాసన గల, నిజాయితీ బియ్యం. గింజ గింజలో SSR కథ ఇదే.",["మిల్లు నుండి తాజాగా","శ్రద్ధగా డెలివరీ"]]
- ];
+export const CH_TE = [["నాట్లు", "వర్షాకాలం రాగానే తెలంగాణ అంతటా రైతులు పొలాలు సిద్ధం చేసి వరి నాట్లు వేస్తారు.", ["వర్షాకాలపు నాట్లు", "స్థానిక పొలాలు"]],
+  ["పంట ఎదుగుదల", "కొన్ని నెలల్లో నారు ఎదిగి పంట పండుతుంది. ఈ వడ్లు పండించే స్థానిక రైతుల నుండే మేము కొంటాం.", ["స్థానిక రైతులు పండించినవి", "పండుతున్న వరి"]],
+  ["కోతలు", "కంకులు బంగారు రంగులోకి మారగానే వరిని కోసి, కట్టలు కట్టి, నూర్పిడి చేసి, బస్తాల్లో నింపుతారు.", ["పండినప్పుడు కోత", "నూర్పిడి, బస్తాల్లో"]],
+  ["మిల్లు గేటు వద్ద", "రైతులు తమ వడ్లను హుజూర్‌నగర్‌లోని మా యార్డుకు తీసుకొస్తారు. ప్రతి లాట్‌ను తూకం వేసి, తేమ, నాణ్యత పరీక్షించాకే తీసుకుంటాం.", ["తూకం", "తేమ పరీక్ష", "గ్రేడింగ్"]],
+  ["శుభ్రపరచడం", "జల్లెడలు, గాలి యంత్రాలు దుమ్ము, తాలు, గడ్డి, రాళ్లను తొలగిస్తాయి. ఆ తర్వాతే వడ్లు ముందుకు వెళ్తాయి.", ["జల్లెడ పట్టడం", "గాలి ఊదడం", "రాళ్ల తొలగింపు"]],
+  ["ఆరబెట్టడం, మిల్లింగ్", "వడ్లను సరైన తేమకు ఆరబెడతాం. తర్వాత రోలర్లు పొట్టును తీసేస్తాయి; గింజ విరగకుండా తవుడును దశలవారీగా తొలగిస్తాం.", ["సమంగా ఆరబెట్టడం", "పొట్టు తొలగింపు", "పూర్తి గింజలు"]],
+  ["పాలిష్, గ్రేడింగ్", "బియ్యాన్ని పాలిష్ చేసి సైజు ప్రకారం గ్రేడ్ చేస్తాం. అందుకే బస్తాలోని గింజలన్నీ ఒకే పొడవు ఉంటాయి.", ["పాలిష్", "సైజు గ్రేడింగ్"]],
+  ["కలర్ సార్టింగ్", "కలర్ సార్టర్ పడుతున్న గింజలను ఒక్కొక్కటిగా పరిశీలిస్తుంది. రంగు మారిన, సుద్ద, విరిగిన గింజలను గాలి దెబ్బతో బయటకు నెట్టేస్తుంది.", ["గింజ గింజ పరిశీలన", "రంగు మారిన గింజల తొలగింపు", "సమానమైన బియ్యం"]],
+  ["ప్యాకింగ్", "బియ్యాన్ని తూకం వేసి 26 కేజీ, 30 కేజీ బస్తాల్లో నింపి, సీల్ చేసి, మిల్లు నుండి వెళ్లే వరకు గోడౌన్‌లో పేర్చుతాం.", ["26 కేజీ, 30 కేజీ బస్తాలు", "మిల్లులోనే సీల్"]],
+  ["మీ వంటింటికి", "ఇక్కడి నుండి బస్తాలు ఏడు రాష్ట్రాల్లోని వ్యాపారులు, షాపులు, క్యాటరర్లకు వెళ్తాయి. మిల్లు వద్దే కొనే కుటుంబాలకూ అమ్ముతాం.", ["హోల్‌సేల్", "మిల్లు వద్దే అమ్మకం"]]];
 
 /* Rice finder texts */
 export const UI = {
-  en:{kicker:"Rice finder",title:"Find your rice",sub:"Two quick questions &mdash; we&rsquo;ll suggest the right rice from our five varieties.",q1:"1. What are you cooking?",q2:"2. How do you like it?",
-      wait:"5 varieties to choose from. Your pick appears here.",rec:"We recommend",wa:"Enquire on WhatsApp",see:"See it in our range",reset:"Start over",
+  en:{kicker:"Rice finder",title:"Find your rice",sub:"Answer two questions and we&rsquo;ll suggest one of our five varieties.",q1:"1. What are you cooking?",q2:"2. How do you like it?",
+      wait:"Your suggestion will appear here.",rec:"Our suggestion",wa:"Enquire on WhatsApp",see:"See it in our range",reset:"Start over",
       msg:n=>"Hello SSR Rice Mill, I would like to enquire about "+n+". Please share price and availability."},
-  te:{kicker:"బియ్యం ఎంపిక",title:"మీ బియ్యాన్ని కనుగొనండి",sub:"రెండు చిన్న ప్రశ్నలు &mdash; మా ఐదు రకాల్లో మీకు సరైన బియ్యం సూచిస్తాం.",q1:"1. మీరు ఏమి వండుతున్నారు?",q2:"2. అన్నం ఎలా ఇష్టం?",
-      wait:"ఎంచుకోవడానికి 5 రకాలు. మీకు సరిపోయేది ఇక్కడ కనిపిస్తుంది.",rec:"మా సూచన",wa:"వాట్సాప్‌లో అడగండి",see:"మా రకాల్లో చూడండి",reset:"మళ్లీ మొదలుపెట్టండి",
+  te:{kicker:"బియ్యం ఎంపిక",title:"మీ బియ్యాన్ని కనుగొనండి",sub:"రెండు ప్రశ్నలకు జవాబు ఇవ్వండి, మా ఐదు రకాల్లో ఒకటి సూచిస్తాం.",q1:"1. మీరు ఏమి వండుతున్నారు?",q2:"2. అన్నం ఎలా ఇష్టం?",
+      wait:"మీకు సరిపోయే బియ్యం ఇక్కడ కనిపిస్తుంది.",rec:"మా సూచన",wa:"వాట్సాప్‌లో అడగండి",see:"మా రకాల్లో చూడండి",reset:"మళ్లీ మొదలుపెట్టండి",
       msg:n=>"నమస్తే SSR రైస్ మిల్, "+n+" గురించి తెలుసుకోవాలనుకుంటున్నాను. దయచేసి ధర, లభ్యత వివరాలు పంపండి."}
  };
 
@@ -73,16 +69,16 @@ export const PICK = {"daily-firm":"bpt","daily-soft":"hmt","wed":"jsrs","biry":"
 
 /* Rice finder: the five varieties; li = position in the "Our rice varieties" list (0 = first) */
 export const RICE = {
-  jsrs:{li:0,name:"JSR Kolam Steam Rice",en:"Clean, aromatic and sizer-graded Lachkari Kolam &mdash; soft, separate grains that hold their shape. The rice families choose for weddings and functions.",
-        te:"శుభ్రం చేసిన, సువాసన గల, సైజర్ గ్రేడెడ్ లచ్కారీ కోలం &mdash; మెత్తగా, విడివిడిగా, ఆకారం చెడని గింజలు. పెళ్లిళ్లు, శుభకార్యాలకు కుటుంబాలు ఎంచుకునే బియ్యం."},
-  jsro:{li:1,name:"JSR Kolam Old Raw Rice",en:"Aged raw Kolam rice. Resting the grain lets it cook up lighter and fluffier, with the gentle fragrance of a traditional kitchen.",
-        te:"పాతబడిన ముడి కోలం బియ్యం. నిల్వ ఉంచడం వల్ల అన్నం తేలికగా, పొంగుగా, సంప్రదాయ వంటింటి సువాసనతో వస్తుంది."},
-  hmt:{li:2,name:"HMT Steam Rice",en:"Premium quality HMT, made the traditional way. Tasty, traditional, classic &mdash; a dependable everyday grain for homes, hotels and trade.",
-        te:"సంప్రదాయ పద్ధతిలో తయారైన ప్రీమియం HMT. రుచికరం, సంప్రదాయం, క్లాసిక్ &mdash; ఇళ్లు, హోటళ్లు, వ్యాపారానికి నమ్మదగిన రోజువారీ బియ్యం."},
-  jeera:{li:3,name:"Jeera Rice",en:"Short-grain aromatic rice that soaks up spice and ghee beautifully &mdash; made for jeera rice, pulao and biryani.",
-        te:"మసాలా, నెయ్యిని చక్కగా పీల్చుకునే పొట్టి గింజ సువాసన బియ్యం &mdash; జీరా రైస్, పులావ్, బిర్యానీ కోసమే."},
-  bpt:{li:4,name:"BPT Sona Masuri Steam Rice",en:"Medium-grain everyday rice with firm, non-sticky grains. The trusted staple of Telugu kitchens.",
-        te:"రోజువారీ వాడకానికి మధ్యస్థ గింజ బియ్యం &mdash; గింజలు గట్టిగా, అంటుకోకుండా ఉంటాయి. తెలుగు వంటిళ్లలో నమ్మకమైన బియ్యం."}
+  jsrs:{li:0,name:"JSR Kolam Steam Rice",en:"Lachkari Kolam, steamed and graded by size. It cooks soft, with separate grains that hold their shape. A common choice for weddings and functions.",
+        te:"లచ్కారీ కోలం, స్టీమ్ చేసి సైజు ప్రకారం గ్రేడ్ చేసినది. అన్నం మెత్తగా, ఆకారం చెడని విడివిడి గింజలతో వస్తుంది. పెళ్లిళ్లు, శుభకార్యాలకు ఎక్కువగా ఎంచుకునే బియ్యం."},
+  jsro:{li:1,name:"JSR Kolam Old Raw Rice",en:"Kolam rice, milled raw and then aged. Aged rice cooks lighter and more separate than new rice.",
+        te:"ముడిగా మిల్లింగ్ చేసి, నిల్వ ఉంచిన కోలం బియ్యం. పాత బియ్యం కొత్త బియ్యం కంటే తేలికగా, విడివిడిగా ఉడుకుతుంది."},
+  hmt:{li:2,name:"HMT Steam Rice",en:"HMT rice, steamed before milling. It cooks soft but not sticky. Everyday rice for homes, hotels and trade.",
+        te:"మిల్లింగ్‌కు ముందు స్టీమ్ చేసిన HMT బియ్యం. అన్నం మెత్తగా ఉంటుంది, కానీ అంటుకోదు. ఇళ్లు, హోటళ్లు, వ్యాపారానికి రోజువారీ బియ్యం."},
+  jeera:{li:3,name:"Jeera Rice",en:"Short, aromatic grains that take up ghee and spices well. For jeera rice, pulao and biryani.",
+        te:"నెయ్యి, మసాలాను బాగా పీల్చుకునే పొట్టి, సువాసన గింజలు. జీరా రైస్, పులావ్, బిర్యానీకి."},
+  bpt:{li:4,name:"BPT Sona Masuri Steam Rice",en:"Medium-grain Sona Masuri, steamed before milling. It cooks firm and separate. Everyday rice in many Telugu homes.",
+        te:"మిల్లింగ్‌కు ముందు స్టీమ్ చేసిన మధ్యస్థ గింజ సోనా మసూరి. అన్నం గట్టిగా, విడివిడిగా వస్తుంది. చాలా తెలుగు ఇళ్లలో రోజూ వండే బియ్యం."}
  };
 
 /* Pre-filled emails [subject, message] per place and language */
@@ -109,7 +105,43 @@ export const CALL_T = {
  };
 
 /* English -> Telugu for every text written in the page (keys are the English text with spaces collapsed) */
-export const TE = {"SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ మిల్ · హుజూర్‌నగర్, తెలంగాణ","Quality rice,":"హుజూర్‌నగర్‌లో","Quality rice":"నాణ్యమైన బియ్యం","We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత ఆధునిక మిల్లులోనే మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం — శుభ్రమైన, బంగారు రంగు, పోషకాలతో నిండిన బియ్యం మీ కోసం.","Clean":"శుభ్రపరచడం","dust, stones & chaff removed":"దుమ్ము, రాళ్లు, పొట్టు తొలగింపు","Japanese technology":"జపాన్ సాంకేతికత","Milled with Satake":"సటాకే సాంకేతికతతో మిల్లింగ్","Our rice is cleaned, polished and sorted with Japanese Satake technology, so only clean, even, whole grains go into your bag.":"మా బియ్యాన్ని జపాన్ సటాకే సాంకేతికతతో శుభ్రం చేసి, పాలిష్ చేసి, గ్రేడింగ్ చేస్తాం — అందుకే మీ బస్తాలో శుభ్రమైన, సమానమైన, విరగని గింజలు మాత్రమే ఉంటాయి.","Discoloured grains out":"రంగు మారిన గింజలు తొలగింపు","Chalky & broken grains out":"సుద్ద, విరిగిన గింజలు తొలగింపు","Stones & stray seeds out":"రాళ్లు, ఇతర గింజలు తొలగింపు","Our rice":"మా బియ్యం",
+export const TE = {"Map to SSR Rice Mill":"SSR రైస్ మిల్ మ్యాప్","Telangana paddy, milled in Huzur Nagar.":"తెలంగాణ వడ్లు, హుజూర్‌నగర్‌లో మిల్లింగ్.",
+    "We buy paddy from local farmers, then clean, mill, sort and pack it at our own mill. Sold under the SSR and A+ brands, in 26 kg and 30 kg bags.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత మిల్లులోనే శుభ్రం చేసి, మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం. SSR, A+ బ్రాండ్లలో 26 కేజీ, 30 కేజీ బస్తాల్లో అమ్ముతాం.",
+    "in rice milling":"రైస్ మిల్లింగ్‌లో",
+    "7 states":"7 రాష్ట్రాలు",
+    "where our rice is sold":"మా బియ్యం దొరికే చోట్లు",
+    "5 varieties":"5 రకాలు",
+    "steam and raw rice":"స్టీమ్ రైస్, రా రైస్",
+    "Nothing added":"ఏమీ కలపం",
+    "just clean, milled rice":"శుభ్రమైన, మిల్లింగ్ చేసిన బియ్యం మాత్రమే",
+    "Packed at the mill":"మిల్లులోనే ప్యాకింగ్",
+    "in 26 kg and 30 kg bags":"26 కేజీ, 30 కేజీ బస్తాల్లో",
+    "How a bag of SSR rice is made":"SSR బియ్యం బస్తా ఎలా తయారవుతుంది",
+    "Ten steps, from the monsoon planting to your kitchen.":"పది దశలు: వర్షాకాలపు నాట్ల నుండి మీ వంటింటి వరకు.",
+    "See our rice":"మా బియ్యం చూడండి",
+    "Cooks soft, with separate grains.":"మెత్తగా ఉడుకుతుంది, గింజలు విడివిడిగా ఉంటాయి.",
+    "The rice Telangana kitchens have always cooked.":"తెలంగాణ వంటిళ్లలో ఎప్పటి నుండో వండుతున్న బియ్యం.",
+    "Kolam, HMT and Sona Masuri, the varieties families buy year after year.":"కోలం, HMT, సోనా మసూరి: కుటుంబాలు ఏటా కొనే రకాలు.",
+    "Everything happens at our own mill":"అంతా మా సొంత మిల్లులోనే",
+    "We buy paddy, clean it, mill it, sort it and pack it under one roof at Sri Sai Ramana Modern Rice Mill, on the Miryalaguda–Kodad Road in Huzur Nagar.":"హుజూర్‌నగర్‌లో మిర్యాలగూడ–కోదాడ రోడ్డుపై ఉన్న శ్రీ సాయి రమణ మోడర్న్ రైస్ మిల్‌లో వడ్లు కొనడం, శుభ్రం చేయడం, మిల్లింగ్, గ్రేడింగ్, ప్యాకింగ్ అన్నీ ఒకే చోట జరుగుతాయి.",
+    "We sell our rice under two brands, SSR and A+, to traders, shops, caterers and families.":"మా బియ్యాన్ని SSR, A+ అనే రెండు బ్రాండ్లలో వ్యాపారులు, షాపులు, క్యాటరర్లు, కుటుంబాలకు అమ్ముతాం.",
+    "Kukkadapu Anil has worked in rice milling for 28 years. He founded Sri Sai Ramana Modern Rice Mill and runs it as Managing Director.":"కుక్కడపు అనిల్ గారు 28 ఏళ్లుగా రైస్ మిల్లింగ్ రంగంలో ఉన్నారు. శ్రీ సాయి రమణ మోడర్న్ రైస్ మిల్‌ను స్థాపించి, మేనేజింగ్ డైరెక్టర్‌గా నడుపుతున్నారు.",
+    "He built the business on steady quality and on long relationships with the farmers who sell paddy to the mill and the customers who buy its rice.":"నిలకడైన నాణ్యత, మిల్లుకు వడ్లు అమ్మే రైతులతో, బియ్యం కొనే కస్టమర్లతో దీర్ఘకాల సంబంధాలు: వీటిపైనే ఆయన ఈ వ్యాపారాన్ని నిర్మించారు.",
+    "His aim is simple: the same good rice in every bag, and a mill that farmers and customers can trust.":"ఆయన లక్ష్యం సులభం: ప్రతి బస్తాలో అదే మంచి బియ్యం, రైతులు, కస్టమర్లు నమ్మగలిగే మిల్లు.",
+    "Five varieties under two brands, all milled at our mill in Huzur Nagar.":"రెండు బ్రాండ్లలో ఐదు రకాలు, అన్నీ హుజూర్‌నగర్‌లోని మా మిల్లులో మిల్లింగ్ చేసినవి.",
+    "Every variety comes in 26 kg and 30 kg bags. Tap a bag to ask for the price.":"ప్రతి రకం 26 కేజీ, 30 కేజీ బస్తాల్లో దొరుకుతుంది. ధర అడగడానికి బస్తాపై నొక్కండి.",
+    "We make both. Here is how they differ.":"మేము రెండూ తయారు చేస్తాం. వాటి మధ్య తేడా ఇది.",
+    "Around the mill":"మిల్లు లోపలా బయటా",
+    "Our building, godown, boiler, dryer and milling floor in Huzur Nagar.":"హుజూర్‌నగర్‌లోని మా భవనం, గోడౌన్, బాయిలర్, డ్రయ్యర్, మిల్లింగ్ ఫ్లోర్.",
+    "Machinery":"యంత్రాలు",
+    "We clean, polish and sort our rice with Satake technology from Japan. Before the rice is packed, it takes out:":"జపాన్ సటాకే సాంకేతికతతో మా బియ్యాన్ని శుభ్రం చేసి, పాలిష్ చేసి, గ్రేడింగ్ చేస్తాం. ప్యాకింగ్‌కు ముందు ఇది వీటిని తొలగిస్తుంది:",
+    "Discoloured grains":"రంగు మారిన గింజలు",
+    "Chalky and broken grains":"సుద్ద, విరిగిన గింజలు",
+    "Stones and stray seeds":"రాళ్లు, ఇతర గింజలు",
+    "Also from the mill":"మిల్లు నుండి ఇంకా",
+    "Milling paddy also gives husk, bran and broken rice. We sell all three.":"వడ్లు మిల్లింగ్ చేస్తే బియ్యంతో పాటు పొట్టు, తవుడు, నూకలు కూడా వస్తాయి. ఈ మూడూ మేము అమ్ముతాం.",
+    "Rice mill on the Miryalaguda–Kodad Road, Huzur Nagar. SSR and A+ rice, wholesale supply and custom milling.":"హుజూర్‌నగర్, మిర్యాలగూడ–కోదాడ రోడ్డుపై రైస్ మిల్. SSR, A+ బియ్యం, హోల్‌సేల్ సరఫరా, మీ వడ్లకు మిల్లింగ్.",
+    "SSR Rice Mill · Huzur Nagar, Telangana":"SSR రైస్ మిల్ · హుజూర్‌నగర్, తెలంగాణ","Quality rice,":"హుజూర్‌నగర్‌లో","Quality rice":"నాణ్యమైన బియ్యం","We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత ఆధునిక మిల్లులోనే మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం — శుభ్రమైన, బంగారు రంగు, పోషకాలతో నిండిన బియ్యం మీ కోసం.","Clean":"శుభ్రపరచడం","dust, stones & chaff removed":"దుమ్ము, రాళ్లు, పొట్టు తొలగింపు","Japanese technology":"జపాన్ సాంకేతికత","Milled with Satake":"సటాకే సాంకేతికతతో మిల్లింగ్","Our rice is cleaned, polished and sorted with Japanese Satake technology, so only clean, even, whole grains go into your bag.":"మా బియ్యాన్ని జపాన్ సటాకే సాంకేతికతతో శుభ్రం చేసి, పాలిష్ చేసి, గ్రేడింగ్ చేస్తాం — అందుకే మీ బస్తాలో శుభ్రమైన, సమానమైన, విరగని గింజలు మాత్రమే ఉంటాయి.","Discoloured grains out":"రంగు మారిన గింజలు తొలగింపు","Chalky & broken grains out":"సుద్ద, విరిగిన గింజలు తొలగింపు","Stones & stray seeds out":"రాళ్లు, ఇతర గింజలు తొలగింపు","Our rice":"మా బియ్యం",
   "Gallery":"గ్యాలరీ",
   "Our story":"మా కథ",
   "About":"మా గురించి",
@@ -236,4 +268,4 @@ export const WA_TE = {"Hello SSR Rice Mill, I would like to know about buying ri
   "Hello SSR Rice Mill, I found your website and have an enquiry. Please get in touch with me.":"నమస్తే SSR రైస్ మిల్, మీ వెబ్‌సైట్ చూశాను, ఒక విషయం అడగాలి. దయచేసి నన్ను సంప్రదించండి."};
 
 /* Browser tab title in Telugu (English comes from index.html) */
-export const TITLE_TE = "SSR రైస్ మిల్ | ప్రీమియం బియ్యం, స్వచ్ఛమైన నాణ్యత";
+export const TITLE_TE = "SSR రైస్ మిల్ | హుజూర్‌నగర్, తెలంగాణలో రైస్ మిల్";

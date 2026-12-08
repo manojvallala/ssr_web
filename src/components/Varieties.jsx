@@ -54,7 +54,7 @@ export default function Varieties() {
   return (
     <section id="shop" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <div className="sh rvl"><span className="abrand">{tr('Our two brands · SSR & A+')}</span><h2>{tr('Our rice varieties')}</h2><p>{tr('Cleaned, milled and packed at our own mill in Huzur Nagar — under two brands.')}</p></div>
+        <div className="sh rvl"><span className="abrand">{tr('Our two brands · SSR & A+')}</span><h2>{tr('Our rice varieties')}</h2><p>{tr('Five varieties under two brands, all milled at our mill in Huzur Nagar.')}</p></div>
         <ol className="vars rvl" aria-label={ta('Varieties we make')}>
           {VARIETIES.map((v) => <li key={v}>{tr(v)}</li>)}
         </ol>
@@ -68,7 +68,7 @@ export default function Varieties() {
             <div className="packs">{APLUS_PACKS.map((p) => <Pack key={p[0]} p={p} onAsk={ask} />)}</div>
           </div>
         </div>
-        <p className="packnote rvl">{tr('Every variety comes in 26 kg and 30 kg packs. Ask at the mill for the full range. ')}<a href="#visit">{tr('Contact us ')}<Icon name="arrow-right" /></a></p>
+        <p className="packnote rvl">{tr('Every variety comes in 26 kg and 30 kg bags. Tap a bag to ask for the price. ')}<a href="#visit">{tr('Contact us ')}<Icon name="arrow-right" /></a></p>
         <RiceTypes />
         <Certs />
       </div>

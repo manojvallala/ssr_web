@@ -29,10 +29,10 @@ export default function Founder() {
           <span className="pbk">{tr('Our founder')}</span>
           <h2 id="fdr-n">{tr('Mr. Kukkadapu Anil')}</h2>
           <p className="fdr-r">{tr('Founder & Managing Director')}</p>
-          <p className="fdr-lead">{tr('With 28 years of extensive experience in the rice milling industry, Mr. Kukkadapu Anil is the driving force behind Sri Sai Ramana Modern Rice Mill (SSR). His journey reflects dedication, entrepreneurial vision and a deep understanding of the rice industry.')}</p>
+          <p className="fdr-lead">{tr('Kukkadapu Anil has worked in rice milling for 28 years. He founded Sri Sai Ramana Modern Rice Mill and runs it as Managing Director.')}</p>
           <div className="fdr-more" id="fdr-more" ref={more}>
-            <p>{tr('As an experienced businessman and visionary entrepreneur, he has built his professional journey around quality, integrity and continuous growth. His commitment to maintaining high standards in rice processing, strengthening relationships with farmers and earning the trust of customers has shaped the foundation of the business.')}</p>
-            <p>{tr('With humble leadership and a forward-thinking approach, Mr. Anil continues to guide the organisation towards excellence and progress. His vision is to uphold the values of trust, deliver consistent quality and build a lasting legacy in the rice milling industry.')}</p>
+            <p>{tr('He built the business on steady quality and on long relationships with the farmers who sell paddy to the mill and the customers who buy its rice.')}</p>
+            <p>{tr('His aim is simple: the same good rice in every bag, and a mill that farmers and customers can trust.')}</p>
           </div>
           <button type="button" className="fdr-tog" aria-expanded={open} aria-controls="fdr-more" onClick={toggle}>
             {tr(open ? 'Show less' : 'Read more')}<Icon name="chevron-down" />

@@ -53,7 +53,7 @@ export default function ByProducts() {
   return (
     <section id="byproducts" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <div className="sh rvl"><span className="abrand">{tr('Nothing goes to waste')}</span><h2>{tr('Rice by-products')}</h2><p>{tr('Milling gives more than rice. The husk, bran and broken grains that come off the paddy each go on to a useful second life.')}</p></div>
+        <div className="sh rvl"><span className="abrand">{tr('Also from the mill')}</span><h2>{tr('Rice by-products')}</h2><p>{tr('Milling paddy also gives husk, bran and broken rice. We sell all three.')}</p></div>
         <div className="byp-top rvl">
           <figure className="byp-fig">
             <Grain tr={tr} />

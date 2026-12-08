@@ -3,9 +3,9 @@ import { useLang } from '../i18n.jsx';
 /* The company tagline, printed on every SSR bag: Tasty • Traditional • Classic.
    Three large words stepped like a staircase, each with one line on what it means. */
 const WORDS = [
-  ['Tasty', 'Soft, separate grains that carry the full flavour of good paddy.'],
-  ['Traditional', 'Milled the time-honoured way, just as Telangana kitchens have always known it.'],
-  ['Classic', 'Kolam, HMT and Sona Masuri — the grains families come back to, year after year.'],
+  ['Tasty', 'Cooks soft, with separate grains.'],
+  ['Traditional', 'The rice Telangana kitchens have always cooked.'],
+  ['Classic', 'Kolam, HMT and Sona Masuri, the varieties families buy year after year.'],
 ];
 
 export default function Tagline() {

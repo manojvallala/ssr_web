@@ -7,8 +7,8 @@ export default function StoryIntro() {
       <div className="wrap">
         <div className="sh">
           <span className="tag">{tr('Our story')}</span>
-          <h2>{tr('From paddy field to your plate')}</h2>
-          <p>{tr('Follow every grain through ten stages — the way SSR grows, gathers, mills and delivers rice.')}</p>
+          <h2>{tr('How a bag of SSR rice is made')}</h2>
+          <p>{tr('Ten steps, from the monsoon planting to your kitchen.')}</p>
         </div>
       </div>
     </section>

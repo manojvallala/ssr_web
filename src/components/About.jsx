@@ -31,9 +31,9 @@ export default function About() {
     <section id="about">
       <div className="wrap story">
         <div className="rvl">
-          <h2>{tr('Delivering freshness from our mill to your table')}</h2>
-          <p>{tr('From the paddy fields of Telangana to homes across the region — every bag is cleaned, milled and sorted with care at Sri Sai Ramana Modern Rice Mill, and delivered with love.')}</p>
-          <p>{tr('With ')}<b>{tr('28 years of experience in the rice field')}</b>{tr(', our two brands, ')}<b>SSR</b>{tr(' and ')}<b>A+</b>{tr(', bring you tasty, traditional, classic rice.')}</p>
+          <h2>{tr('Everything happens at our own mill')}</h2>
+          <p>{tr('We buy paddy, clean it, mill it, sort it and pack it under one roof at Sri Sai Ramana Modern Rice Mill, on the Miryalaguda–Kodad Road in Huzur Nagar.')}</p>
+          <p>{tr('We sell our rice under two brands, SSR and A+, to traders, shops, caterers and families.')}</p>
           <a className="btn o" href="#visit">{tr('Visit the mill')}</a>
         </div>
         <div className="sq rvl" ref={sq}>

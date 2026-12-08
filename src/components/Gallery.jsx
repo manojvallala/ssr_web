@@ -70,8 +70,8 @@ export default function Gallery() {
   return (
     <section id="gallery" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <div className="sh rvl"><h2>{tr('SSR in pictures')}</h2><p>{tr('Rooted in hard work, delivered with quality.')}</p></div>
-        <div className="gshow rvl" id="gal" ref={gal} role="region" aria-roledescription="slideshow" aria-label={ta('SSR in pictures')}>
+        <div className="sh rvl"><h2>{tr('Around the mill')}</h2><p>{tr('Our building, godown, boiler, dryer and milling floor in Huzur Nagar.')}</p></div>
+        <div className="gshow rvl" id="gal" ref={gal} role="region" aria-roledescription="slideshow" aria-label={ta('Around the mill')}>
           <div className="gst" ref={stage}>
             {PICS.map(([file, alt, pan], i) => (
               <figure key={file} className={i === 0 ? 'gsl on' : 'gsl'}

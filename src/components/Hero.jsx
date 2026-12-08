@@ -42,8 +42,8 @@ export default function Hero() {
       <div className="hg">
         <div className="hl">
           <span className="pill">{tr('SSR Rice Mill · Huzur Nagar, Telangana')}</span>
-          <h1>{tr('Quality rice, ')}<em>{tr('milled fresh')}</em>{tr(' in Huzur Nagar.')}</h1>
-          <p>{tr('We buy paddy from local farmers and turn it into clean, golden, nutritious rice — milled, sorted and packed at our own modern mill.')}</p>
+          <h1>{tr('Telangana paddy, milled in Huzur Nagar.')}</h1>
+          <p>{tr('We buy paddy from local farmers, then clean, mill, sort and pack it at our own mill. Sold under the SSR and A+ brands, in 26 kg and 30 kg bags.')}</p>
           <div className="hb"><a className="btn" href="#story-intro">{tr('See how we make it')}</a><a className="btn o" href="#visit">{tr('Visit the mill')}</a></div>
         </div>
       </div>

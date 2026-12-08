@@ -28,7 +28,7 @@ export default function Footer() {
           <div className="flock"><img src="assets/logo/ssr-mark-light.png" width="410" height="215" alt={ta('Sri Sai Ramana Modern Rice Mill (SSR)')} loading="lazy" /></div>
           <p className="ftag">{tr('Tasty · Traditional · Classic')}</p>
           <h4 style={{ display: 'none' }}>{tr('SSR Rice Mill')}</h4>
-          <p style={{ maxWidth: '380px' }}>{tr('Premium rice milled with care for everyday meals and special moments. Grain you can trust, straight from the mill.')}</p>
+          <p style={{ maxWidth: '380px' }}>{tr('Rice mill on the Miryalaguda–Kodad Road, Huzur Nagar. SSR and A+ rice, wholesale supply and custom milling.')}</p>
           <p className="fct">
             <a href={'tel:' + PHONE_TEL}><Icon name="phone" />{' ' + PHONE_TEXT}</a><br />
             <a href={'tel:' + PHONE2_TEL}><Icon name="phone" />{' ' + PHONE2_TEXT}</a><br />

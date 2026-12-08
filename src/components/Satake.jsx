@@ -2,7 +2,7 @@ import { useLang } from '../i18n.jsx';
 import { Icon } from './Icons.jsx';
 
 /* what Japanese Satake technology does for the grain */
-const SORTS = ['Discoloured grains out', 'Chalky & broken grains out', 'Stones & stray seeds out'];
+const SORTS = ['Discoloured grains', 'Chalky and broken grains', 'Stones and stray seeds'];
 
 export default function Satake() {
   const { tr } = useLang();
@@ -11,9 +11,9 @@ export default function Satake() {
       <div className="wrap">
         <div className="sat rvl">
           <div>
-            <span className="pbk">{tr('Japanese technology')}</span>
+            <span className="pbk">{tr('Machinery')}</span>
             <h2>{tr('Milled with Satake')}</h2>
-            <p>{tr('Our rice is cleaned, polished and sorted with Japanese Satake technology, so only clean, even, whole grains go into your bag.')}</p>
+            <p>{tr('We clean, polish and sort our rice with Satake technology from Japan. Before the rice is packed, it takes out:')}</p>
           </div>
           <ul>
             {SORTS.map((x) => <li key={x}><Icon name="check" />{tr(x)}</li>)}
