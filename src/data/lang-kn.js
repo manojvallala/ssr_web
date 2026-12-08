@@ -4,7 +4,7 @@ const UI = {"kicker":"ಅಕ್ಕಿ ಆಯ್ಕೆ","title":"ನಿಮ್ಮ 
 
 export default {
   title: "SSR ರೈಸ್ ಮಿಲ್ | ಹುಜೂರ್‌ನಗರ, ತೆಲಂಗಾಣದ ರೈಸ್ ಮಿಲ್",
-  T: {"Map to SSR Rice Mill":"SSR ರೈಸ್ ಮಿಲ್ ನಕ್ಷೆ","Telangana paddy, milled in Huzur Nagar.":"ತೆಲಂಗಾಣದ ಭತ್ತ, ಹುಜೂರ್‌ನಗರದಲ್ಲಿ ಮಿಲ್ಲಿಂಗ್.",
+  T: {"Telangana paddy,":"ತೆಲಂಗಾಣದ ಭತ್ತ,","milled in Huzur Nagar.":"ಹುಜೂರ್‌ನಗರದಲ್ಲಿ ಮಿಲ್ಲಿಂಗ್.","Map to SSR Rice Mill":"SSR ರೈಸ್ ಮಿಲ್ ನಕ್ಷೆ","Telangana paddy, milled in Huzur Nagar.":"ತೆಲಂಗಾಣದ ಭತ್ತ, ಹುಜೂರ್‌ನಗರದಲ್ಲಿ ಮಿಲ್ಲಿಂಗ್.",
     "We buy paddy from local farmers, then clean, mill, sort and pack it at our own mill. Sold under the SSR and A+ brands, in 26 kg and 30 kg bags.":"ಸ್ಥಳೀಯ ರೈತರಿಂದ ಭತ್ತ ಖರೀದಿಸಿ, ನಮ್ಮದೇ ಮಿಲ್‌ನಲ್ಲಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ಮಿಲ್ ಮಾಡಿ, ವಿಂಗಡಿಸಿ, ಪ್ಯಾಕ್ ಮಾಡುತ್ತೇವೆ. SSR ಮತ್ತು A+ ಬ್ರ್ಯಾಂಡ್‌ಗಳಲ್ಲಿ 26 kg ಮತ್ತು 30 kg ಚೀಲಗಳಲ್ಲಿ ಮಾರುತ್ತೇವೆ.",
     "in rice milling":"ಅಕ್ಕಿ ಮಿಲ್ಲಿಂಗ್‌ನಲ್ಲಿ",
     "7 states":"7 ರಾಜ್ಯಗಳು",

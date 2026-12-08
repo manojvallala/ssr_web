@@ -4,7 +4,7 @@ const UI = {"kicker":"चावल चुनें","title":"अपना चा
 
 export default {
   title: "SSR राइस मिल | हुज़ूरनगर, तेलंगाना की राइस मिल",
-  T: {"Map to SSR Rice Mill":"SSR राइस मिल का नक्शा","Telangana paddy, milled in Huzur Nagar.":"तेलंगाना का धान, हुज़ूरनगर में मिलिंग।",
+  T: {"Telangana paddy,":"तेलंगाना का धान,","milled in Huzur Nagar.":"हुज़ूरनगर में मिलिंग।","Map to SSR Rice Mill":"SSR राइस मिल का नक्शा","Telangana paddy, milled in Huzur Nagar.":"तेलंगाना का धान, हुज़ूरनगर में मिलिंग।",
     "We buy paddy from local farmers, then clean, mill, sort and pack it at our own mill. Sold under the SSR and A+ brands, in 26 kg and 30 kg bags.":"हम स्थानीय किसानों से धान ख़रीदते हैं, फिर अपनी ही मिल में उसकी सफ़ाई, मिलिंग, छँटाई और पैकिंग करते हैं। यह चावल SSR और A+ ब्रांड के नाम से 26 kg और 30 kg की बोरियों में बिकता है।",
     "in rice milling":"चावल मिलिंग में",
     "7 states":"7 राज्य",

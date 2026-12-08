@@ -105,7 +105,7 @@ export const CALL_T = {
  };
 
 /* English -> Telugu for every text written in the page (keys are the English text with spaces collapsed) */
-export const TE = {"Map to SSR Rice Mill":"SSR రైస్ మిల్ మ్యాప్","Telangana paddy, milled in Huzur Nagar.":"తెలంగాణ వడ్లు, హుజూర్‌నగర్‌లో మిల్లింగ్.",
+export const TE = {"Telangana paddy,":"తెలంగాణ వడ్లు,","milled in Huzur Nagar.":"హుజూర్‌నగర్‌లో మిల్లింగ్.","Map to SSR Rice Mill":"SSR రైస్ మిల్ మ్యాప్","Telangana paddy, milled in Huzur Nagar.":"తెలంగాణ వడ్లు, హుజూర్‌నగర్‌లో మిల్లింగ్.",
     "We buy paddy from local farmers, then clean, mill, sort and pack it at our own mill. Sold under the SSR and A+ brands, in 26 kg and 30 kg bags.":"స్థానిక రైతుల నుండి వడ్లు కొని, మా సొంత మిల్లులోనే శుభ్రం చేసి, మిల్లింగ్ చేసి, గ్రేడింగ్ చేసి, ప్యాక్ చేస్తాం. SSR, A+ బ్రాండ్లలో 26 కేజీ, 30 కేజీ బస్తాల్లో అమ్ముతాం.",
     "in rice milling":"రైస్ మిల్లింగ్‌లో",
     "7 states":"7 రాష్ట్రాలు",
