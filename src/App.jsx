@@ -13,8 +13,6 @@ import Founder from './components/Founder.jsx';
 import RiceFinder from './components/RiceFinder.jsx';
 import Varieties from './components/Varieties.jsx';
 import Gallery from './components/Gallery.jsx';
-import Band from './components/Band.jsx';
-import OurPromise from './components/Promise.jsx';
 import Satake from './components/Satake.jsx';
 import ByProducts from './components/ByProducts.jsx';
 import Faq from './components/Faq.jsx';
@@ -31,7 +29,6 @@ function Page() {
   return (
     <>
       <IconSprite />
-      <div className="sprog" id="sprog" aria-hidden="true"></div>
       <AnnounceBar />
       <Header />
       <main id="top">
@@ -45,8 +42,6 @@ function Page() {
         <RiceFinder />
         <Varieties />
         <Gallery />
-        <Band />
-        <OurPromise />
         <Satake />
         <ByProducts />
         <Faq />

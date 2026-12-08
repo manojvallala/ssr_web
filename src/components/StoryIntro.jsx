@@ -4,10 +4,12 @@ export default function StoryIntro() {
   const { tr } = useLang();
   return (
     <section className="sintro" id="story-intro">
-      <div className="wrap sh" style={{ margin: 0 }}>
-        <span className="tag" style={{ fontSize: '12px', letterSpacing: '.3em', textTransform: 'uppercase', color: 'var(--gold2)' }}>{tr('Our story')}</span>
-        <h2 style={{ marginTop: '12px' }}>{tr('From paddy field to your plate')}</h2>
-        <p>{tr('Follow every grain through ten stages — the way SSR grows, gathers, mills and delivers rice.')}</p>
+      <div className="wrap">
+        <div className="sh">
+          <span className="tag">{tr('Our story')}</span>
+          <h2>{tr('From paddy field to your plate')}</h2>
+          <p>{tr('Follow every grain through ten stages — the way SSR grows, gathers, mills and delivers rice.')}</p>
+        </div>
       </div>
     </section>
   );

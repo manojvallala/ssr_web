@@ -11,7 +11,6 @@ export function useReveal() {
 }
 
 /* Page chrome driven by scrolling, all from one passive listener (one frame at most per scroll):
-   - the thin gold reading-progress line at the top (#sprog)
    - phones / tablets: the header slides away while scrolling down and comes back on any scroll up
    - the menu link for the section being read is marked (.act)
    - the contact buttons (phone bar / WhatsApp button) show once the hero is passed, and step aside while the
@@ -19,7 +18,6 @@ export function useReveal() {
 export function useScrollUI() {
   useEffect(() => {
     const root = document.documentElement;
-    const bar = document.getElementById('sprog');
     const hero = document.getElementById('hero');
     const small = window.matchMedia('(max-width: 980px)');
     /* each menu link and the sections it stands for (sections without a link, like the Satake one, mark none) */
@@ -36,8 +34,7 @@ export function useScrollUI() {
 
     const update = () => {
       raf = 0;
-      const y = window.scrollY, max = root.scrollHeight - window.innerHeight;
-      if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+      const y = window.scrollY;
       const dy = y - lastY;
       if (Math.abs(dy) > 6 || y < 80) {
         const hide = small.matches && dy > 0 && y > 360 && !document.querySelector('.lngm.on');

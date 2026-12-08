@@ -105,7 +105,6 @@ export default function Story() {
         <div className="sl">
           {list.map((c, k) => (
             <div className={k === i ? 'st on' : 'st'} key={k} aria-hidden={k !== i}>
-              <div className="snum">{pad(k)}</div>
               <span className="sk">{P.CHAPTER.label.replace('{n}', pad(k)).replace('{N}', N)}</span>
               <h3 className="sh3">{dec(c[0])}</h3>
               <p>{dec(c[1])}</p>

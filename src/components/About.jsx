@@ -38,7 +38,7 @@ export default function About() {
         </div>
         <div className="sq rvl" ref={sq}>
           {hasVideo && <Video ref={vid} loop preload="none" aria-hidden="true" data-src={vsrc('assets/story/07')} />}
-          <div>{tr('Cleaned.')}<br />{tr('Milled.')}<br />{tr('Sorted.')}<small>{tr('Tasty · Traditional · Classic')}</small></div>
+          <div>{tr('Cleaned.')}<br />{tr('Milled.')}<br />{tr('Sorted.')}</div>
         </div>
       </div>
     </section>
