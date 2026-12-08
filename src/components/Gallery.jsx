@@ -6,8 +6,10 @@ import { useLang } from '../i18n.jsx';
    pan: tall pictures pan top -> bottom ('x': wide ones pan left -> right) instead of zooming, so nothing is left out */
 const PICS = [
   ['ssr-mill-building.jpg', 'The SSR rice mill building in Huzur Nagar', 'x'],
-  ['ssr-mill-hall.jpg', 'Inside our mill: the milling hall and its machinery floors'],
+  ['ssr-godown.jpg', 'Our storage godown, stacked high with jute bags', 'x'],
+  ['ssr-boiler.jpg', 'Our steam boiler, which makes the steam for our steam rice'],
   ['ssr-dryer-towers.jpg', 'Our paddy dryer and elevator towers', true],
+  ['ssr-mill-hall.jpg', 'Inside our mill: the milling hall and its machinery floors'],
   ['ssr-milling-machines.jpg', 'Rice milling machines on our mill floor'],
 ];
 const DUR = Math.max(3, GALLERY_SECONDS) * 1000;

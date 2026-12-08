@@ -16,6 +16,7 @@ import Gallery from './components/Gallery.jsx';
 import Band from './components/Band.jsx';
 import OurPromise from './components/Promise.jsx';
 import Satake from './components/Satake.jsx';
+import ByProducts from './components/ByProducts.jsx';
 import Faq from './components/Faq.jsx';
 import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
@@ -47,6 +48,7 @@ function Page() {
         <Band />
         <OurPromise />
         <Satake />
+        <ByProducts />
         <Faq />
         <Visit />
       </main>
