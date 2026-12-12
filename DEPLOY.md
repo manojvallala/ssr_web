@@ -22,6 +22,8 @@ npm run preview    # serve the production build at http://localhost:5173
 | Texts: announcement bar, FAQs, story chapters, rice finder, emails, call panel, all Telugu translations | `src/data/content.js` |
 | Photos, videos, logo, favicon (served as `/assets/...`) | `public/assets/` |
 | Original photos and old logo set (not published) | `assets/` |
+| Search engines: title, description, canonical, structured data | `index.html` (`<head>`) |
+| Search engines: page text for crawlers, FAQ data, sitemap.xml (made by `npm run build`) | `tools/prerender.mjs` |
 
 ## Before you deploy
 - [ ] Videos total about 90 MB. Compress them if you can (see `assets/FOOTAGE-CHECKLIST.txt`) for faster loading on phones.
@@ -47,6 +49,17 @@ Note: Vercel's free Hobby plan is for personal, non-commercial use. A business s
 
 ## Custom domain
 Add the domain in the host's dashboard (Vercel: Project -> Settings -> Domains. Render: Settings -> Custom Domains) and set the DNS records it shows.
+
+## Search engines (SEO)
+`npm run build` also writes the page's text into `dist/index.html`, the FAQ as structured data, and `dist/sitemap.xml` (see `tools/prerender.mjs`). Visitors never see any of it: the page looks and works exactly the same.
+
+- **Set `SITE_URL`** in the host's environment variables to the site's final address, exactly as it shows in the browser bar after any redirect (e.g. `https://www.ssrricemill.in`, no trailing slash). The canonical link, link previews and the sitemap use it.
+  - Vercel picks its production domain by itself, but set it anyway if the site has both `www.` and non-`www` addresses.
+  - Render: needed for a custom domain, otherwise the `.onrender.com` address is used.
+  - Without it (a local build), the sitemap is skipped with a warning.
+- After deploying: Google Search Console -> Sitemaps -> submit `sitemap.xml`. Bing Webmaster Tools can import the site from Search Console.
+- Check the structured data at https://search.google.com/test/rich-results with the live address.
+- Keep `public/google59245dc2f0e71b00.html` (Search Console ownership check).
 
 ## Updating later
 Edit the files, check with `npm run dev`, then deploy again (or push to GitHub for automatic deploys).

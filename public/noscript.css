@@ -1,1 +1,3 @@
 .ldr{display:none}
+/* JavaScript off: the page's plain-HTML copy (tools/prerender.mjs) shows, with no scroll-in effects to wait for */
+.rvl,:is(.trust,.prom,.vars,.certs).rvl>*{opacity:1;transform:none}

@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SSR Rice Mill | Premium Rice, Pure Quality</title>
+<title>SSR Rice Mill, Huzur Nagar | Premium Rice, Pure Quality</title>
 <script>try{var l=localStorage.getItem("ssr-lang");if(l==="te"||l==="hi"||l==="kn")document.documentElement.lang=l}catch(e){}</script>
 <meta name="description" content="Sri Sai Ramana Modern Rice Mill, Huzur Nagar, Telangana — quality rice, SSR &amp; A+ brands, wholesale supply and custom milling.">
 <meta name="theme-color" content="#1f3d2b">
+<!-- search engines: the one address of this page, and permission to show large photos / full snippets in results -->
+<link rel="canonical" href="__SITE_URL__/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <!-- link previews (WhatsApp, Facebook, Instagram, X ...). __SITE_URL__ is filled in at build time: vite.config.js -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SSR Rice Mill">
@@ -19,8 +22,12 @@
 <meta property="og:image:alt" content="SSR Rice Mill — quality rice, milled fresh in Huzur Nagar">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
-<!-- the mill as a local business, for Google Search and Maps -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"__SITE_URL__/#mill","name":"Sri Sai Ramana Modern Rice Mill","alternateName":"SSR Rice Mill","description":"Rice mill in Huzur Nagar, Telangana: SSR and A+ rice brands, wholesale supply in 26 kg and 30 kg packs, and custom milling.","url":"__SITE_URL__/","image":"__SITE_URL__/assets/og-image.jpg","logo":"__SITE_URL__/assets/logo/ssr-mark.png","telephone":"+91-99630-83339","email":"srisairamanapbmrm@gmail.com","areaServed":["Telangana","Andhra Pradesh","Maharashtra","Karnataka","Tamil Nadu","Madhya Pradesh","Goa"],"address":{"@type":"PostalAddress","streetAddress":"Miryalaguda – Kodad Rd, Opposite HP Petrol Bunk","addressLocality":"Huzur Nagar","addressRegion":"Telangana","postalCode":"508204","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":16.9077953,"longitude":79.8633345},"hasMap":"https://maps.app.goo.gl/t5rBpYjnioFWkWK38","founder":{"@type":"Person","name":"Kukkadapu Anil"},"sameAs":["https://www.instagram.com/srisairamana_/","https://www.facebook.com/share/1VtNDvgNjd/"]}</script>
+<!-- for Google Search and Maps: the website (its name in results) and the mill as a local business.
+     Facts only from the page itself; the FAQ is added at build time from the page's own texts (tools/prerender.mjs) -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"__SITE_URL__/#website","url":"__SITE_URL__/","name":"SSR Rice Mill","alternateName":"Sri Sai Ramana Modern Rice Mill","inLanguage":"en-IN","publisher":{"@id":"__SITE_URL__/#mill"}},
+{"@type":"LocalBusiness","@id":"__SITE_URL__/#mill","name":"Sri Sai Ramana Modern Rice Mill","alternateName":"SSR Rice Mill","description":"Rice mill in Huzur Nagar, Telangana: SSR and A+ rice brands, wholesale supply in 26 kg and 30 kg packs, and custom milling.","url":"__SITE_URL__/","image":["__SITE_URL__/assets/og-image.jpg","__SITE_URL__/assets/pics/web/ssr-mill-building.jpg","__SITE_URL__/assets/pics/web/ssr-mill-hall.jpg","__SITE_URL__/assets/pics/web/ssr-milling-machines.jpg"],"logo":"__SITE_URL__/assets/logo/ssr-mark.png","telephone":"+91-99630-83339","email":"srisairamanapbmrm@gmail.com","contactPoint":{"@type":"ContactPoint","telephone":"+91-80198-32780","contactType":"customer service"},"brand":[{"@type":"Brand","name":"SSR"},{"@type":"Brand","name":"A+"}],"areaServed":["Telangana","Andhra Pradesh","Maharashtra","Karnataka","Tamil Nadu","Madhya Pradesh","Goa"],"address":{"@type":"PostalAddress","streetAddress":"Miryalaguda – Kodad Rd, Opposite HP Petrol Bunk","addressLocality":"Huzur Nagar","addressRegion":"Telangana","postalCode":"508204","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":16.9077953,"longitude":79.8633345},"hasMap":"https://maps.app.goo.gl/t5rBpYjnioFWkWK38","founder":{"@type":"Person","name":"Kukkadapu Anil","jobTitle":"Founder & Managing Director"},"sameAs":["https://www.instagram.com/srisairamana_/","https://www.facebook.com/share/1VtNDvgNjd/"]}
+]}</script>
 <link rel="icon" type="image/png" href="assets/logo/favicon.png">
 <link rel="apple-touch-icon" href="assets/logo/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +117,8 @@
  requestAnimationFrame(loop);
  function hide(){if(gone)return;gone=true;l.classList.add("done");d.classList.remove("ldg");setTimeout(function(){if(l.parentNode)l.parentNode.removeChild(l)},900)}
  /* never lift the curtain on an empty page: wait until the app has drawn the site (slow phone networks) */
- function app(){var r=document.getElementById("root");return !!(r&&r.firstElementChild)}
+ /* (#root starts with a plain-HTML copy of the page for search engines, marked data-pre: that one does not count) */
+ function app(){var r=document.getElementById("root");return !!(r&&r.firstElementChild&&!r.hasAttribute("data-pre"))}
  function ready(){(function w(){if(app())setTimeout(hide,Math.max(0,MIN-(Date.now()-t0)));else setTimeout(w,100)})()}
  if(document.readyState==="complete")ready();else addEventListener("load",ready);
  setTimeout(function cap(){if(app()||Date.now()-t0>20000)hide();else setTimeout(cap,250)},5000);
