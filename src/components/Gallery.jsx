@@ -11,6 +11,10 @@ const PICS = [
   ['ssr-dryer-towers.jpg', 'Our paddy dryer and elevator towers', true],
   ['ssr-mill-hall.jpg', 'Inside our mill: the milling hall and its machinery floors'],
   ['ssr-milling-machines.jpg', 'Rice milling machines on our mill floor'],
+  ['ssr-bag-filling.jpg', 'A pink SSR rice bag being filled at our packing machine', true],
+  ['ssr-aplus-bag.jpg', 'A freshly packed A+ rice bag on our packing line', true],
+  ['ssr-bag-conveyor.jpg', 'Packed SSR rice bags moving up the conveyor', true],
+  ['ssr-loaded-lorry.jpg', 'A lorry loaded with SSR rice bags, ready to leave the mill', 'x'],
 ];
 const DUR = Math.max(3, GALLERY_SECONDS) * 1000;
 /* a different drift for each picture so it feels like camera movement */

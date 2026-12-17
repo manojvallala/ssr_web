@@ -11,7 +11,7 @@ import Video from './Video.jsx';
    Previous/next arrows, the dots, swipe (phones) and the arrow keys move by hand; after that the chapter stays HOLD ms.
    Plays only while the section is on screen (and the hover pauses it on desktop). Nothing depends on scrolling.
    Each chapter's clip is /assets/story/NN.mp4 (phones: NN-m.mp4) with poster picture NN.jpg, NN from CLIPS (texts in data/content.js). */
-const CLIPS = ['01', '02', '03', '04', '05', '07', '08', '09', '10', '11'];   // one per chapter, in order
+const CLIPS = ['01', '02', '03', '04', '05', '07', '08', '09', '12', '11'];   // one per chapter, in order (12: our own packing line)
 const N = CH.length;
 const STEP = 8000, HOLD = 15000;
 const pad = (i) => String(i + 1).padStart(2, '0');
